@@ -92,6 +92,11 @@ static void copyMoveOrLink(Operation operation, const QList<QUrl> &urlList, QWid
     } else {
         dialog->setFileMode(QFileDialog::Directory);
         dialog->setOption(QFileDialog::ShowDirsOnly, true);
+        // Choosing a destination folder is an "open" operation. In save mode,
+        // portal and GTK dialogs ask for a file name and keep the accept button
+        // disabled, and the KDE dialog turns the "Name" field into the folder
+        // just entered.
+        dialog->setAcceptMode(QFileDialog::AcceptOpen);
     }
 
     QUrl dirUrl = contextManager->targetDirUrl();
