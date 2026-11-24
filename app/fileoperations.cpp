@@ -51,7 +51,6 @@ static void copyMoveOrLink(Operation operation, const QList<QUrl> &urlList, QWid
     const int numberOfImages = urlList.count();
 
     auto dialog = new QFileDialog(parent->nativeParentWidget(), QString());
-    dialog->setAcceptMode(QFileDialog::AcceptSave);
     dialog->setAttribute(Qt::WA_DeleteOnClose);
     dialog->setModal(true);
 
@@ -87,15 +86,12 @@ static void copyMoveOrLink(Operation operation, const QList<QUrl> &urlList, QWid
     }
 
     if (numberOfImages == 1) {
+        dialog->setAcceptMode(QFileDialog::AcceptSave);
         dialog->setFileMode(QFileDialog::AnyFile);
         dialog->selectUrl(urlList.constFirst());
     } else {
         dialog->setFileMode(QFileDialog::Directory);
         dialog->setOption(QFileDialog::ShowDirsOnly, true);
-        // Choosing a destination folder is an "open" operation. In save mode,
-        // portal and GTK dialogs ask for a file name and keep the accept button
-        // disabled, and the KDE dialog turns the "Name" field into the folder
-        // just entered.
         dialog->setAcceptMode(QFileDialog::AcceptOpen);
     }
 
