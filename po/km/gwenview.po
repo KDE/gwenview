@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gwenview\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-27 01:01+0000\n"
+"POT-Creation-Date: 2026-11-29 01:03+0000\n"
 "PO-Revision-Date: 2012-07-11 10:26+0700\n"
 "Last-Translator: Khoem Sokhem <khoemsokhem@khmeros.info>\n"
 "Language-Team: Khmer\n"
@@ -303,7 +303,7 @@ msgstr "មើល​រូបភាព"
 msgid "Advanced"
 msgstr "កម្រិតខ្ពស់"
 
-#: app/fileoperations.cpp:63
+#: app/fileoperations.cpp:62
 #, fuzzy, kde-format
 #| msgctxt "@action:button"
 #| msgid "Copy"
@@ -311,7 +311,7 @@ msgctxt "@title:window %1 file name"
 msgid "Copy %1"
 msgstr "ចម្លង"
 
-#: app/fileoperations.cpp:65
+#: app/fileoperations.cpp:64
 #, fuzzy, kde-format
 #| msgid "Loop on images"
 msgctxt "@title:window %1 number of images"
@@ -319,13 +319,13 @@ msgid "Copy %1 image"
 msgid_plural "Copy %1 images"
 msgstr[0] "រង្វិល​ជុំ​លើ​រូបភាព"
 
-#: app/fileoperations.cpp:67
+#: app/fileoperations.cpp:66
 #, kde-format
 msgctxt "@action:button"
 msgid "Copy"
 msgstr "ចម្លង"
 
-#: app/fileoperations.cpp:71
+#: app/fileoperations.cpp:70
 #, fuzzy, kde-format
 #| msgctxt "@action:button"
 #| msgid "Move"
@@ -333,7 +333,7 @@ msgctxt "@title:window %1 file name"
 msgid "Move %1"
 msgstr "ផ្លាស់ទី"
 
-#: app/fileoperations.cpp:73
+#: app/fileoperations.cpp:72
 #, fuzzy, kde-format
 #| msgctxt "%1 is collection name, %2 is image count in collection"
 #| msgid "%1 (%2 image)"
@@ -343,13 +343,13 @@ msgid "Move %1 image"
 msgid_plural "Move %1 images"
 msgstr[0] "%1 (រូបភាព %2)"
 
-#: app/fileoperations.cpp:75
+#: app/fileoperations.cpp:74
 #, kde-format
 msgctxt "@action:button"
 msgid "Move"
 msgstr "ផ្លាស់ទី"
 
-#: app/fileoperations.cpp:79
+#: app/fileoperations.cpp:78
 #, fuzzy, kde-format
 #| msgctxt "@action:button"
 #| msgid "Link"
@@ -357,7 +357,7 @@ msgctxt "@title:window %1 file name"
 msgid "Link %1"
 msgstr "តំណ"
 
-#: app/fileoperations.cpp:81
+#: app/fileoperations.cpp:80
 #, fuzzy, kde-format
 #| msgctxt "%1 is collection name, %2 is image count in collection"
 #| msgid "%1 (%2 image)"
@@ -367,28 +367,28 @@ msgid "Link %1 image"
 msgid_plural "Link %1 images"
 msgstr[0] "%1 (រូបភាព %2)"
 
-#: app/fileoperations.cpp:83
+#: app/fileoperations.cpp:82
 #, kde-format
 msgctxt "@action:button"
 msgid "Link"
 msgstr "តំណ"
 
-#: app/fileoperations.cpp:194
+#: app/fileoperations.cpp:195
 #, kde-format
 msgid "Move Here"
 msgstr "ផ្លាស់ទី​នៅ​ទីនេះ"
 
-#: app/fileoperations.cpp:195
+#: app/fileoperations.cpp:196
 #, kde-format
 msgid "Copy Here"
 msgstr "ចម្លង​នៅ​ទីនេះ"
 
-#: app/fileoperations.cpp:196
+#: app/fileoperations.cpp:197
 #, kde-format
 msgid "Link Here"
 msgstr "តភ្ជាប់​នៅ​ទីនេះ"
 
-#: app/fileoperations.cpp:198
+#: app/fileoperations.cpp:199
 #, kde-format
 msgid "Cancel"
 msgstr "បោះបង់"

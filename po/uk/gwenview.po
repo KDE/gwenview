@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gwenview\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-27 01:01+0000\n"
-"PO-Revision-Date: 2026-09-23 15:43+0300\n"
+"POT-Creation-Date: 2026-11-29 01:03+0000\n"
+"PO-Revision-Date: 2026-11-28 12:50+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -305,13 +305,13 @@ msgstr "Перегляд зображення"
 msgid "Advanced"
 msgstr "Додатково"
 
-#: app/fileoperations.cpp:63
+#: app/fileoperations.cpp:62
 #, kde-format
 msgctxt "@title:window %1 file name"
 msgid "Copy %1"
 msgstr "Копіювати %1"
 
-#: app/fileoperations.cpp:65
+#: app/fileoperations.cpp:64
 #, kde-format
 msgctxt "@title:window %1 number of images"
 msgid "Copy %1 image"
@@ -321,19 +321,19 @@ msgstr[1] "Копіювати %1 зображення"
 msgstr[2] "Копіювати %1 зображень"
 msgstr[3] "Копіювати %1 зображення"
 
-#: app/fileoperations.cpp:67
+#: app/fileoperations.cpp:66
 #, kde-format
 msgctxt "@action:button"
 msgid "Copy"
 msgstr "Копіювати"
 
-#: app/fileoperations.cpp:71
+#: app/fileoperations.cpp:70
 #, kde-format
 msgctxt "@title:window %1 file name"
 msgid "Move %1"
 msgstr "Пересунути %1"
 
-#: app/fileoperations.cpp:73
+#: app/fileoperations.cpp:72
 #, kde-format
 msgctxt "@title:window %1 number of images"
 msgid "Move %1 image"
@@ -343,19 +343,19 @@ msgstr[1] "Пересунути %1 зображення"
 msgstr[2] "Пересунути %1 зображень"
 msgstr[3] "Пересунути %1 зображення"
 
-#: app/fileoperations.cpp:75
+#: app/fileoperations.cpp:74
 #, kde-format
 msgctxt "@action:button"
 msgid "Move"
 msgstr "Пересунути"
 
-#: app/fileoperations.cpp:79
+#: app/fileoperations.cpp:78
 #, kde-format
 msgctxt "@title:window %1 file name"
 msgid "Link %1"
 msgstr "Створити посилання на %1"
 
-#: app/fileoperations.cpp:81
+#: app/fileoperations.cpp:80
 #, kde-format
 msgctxt "@title:window %1 number of images"
 msgid "Link %1 image"
@@ -365,28 +365,28 @@ msgstr[1] "Створити посилання на %1 зображення"
 msgstr[2] "Створити посилання на %1 зображень"
 msgstr[3] "Створити посилання на %1 зображення"
 
-#: app/fileoperations.cpp:83
+#: app/fileoperations.cpp:82
 #, kde-format
 msgctxt "@action:button"
 msgid "Link"
 msgstr "Посилання"
 
-#: app/fileoperations.cpp:194
+#: app/fileoperations.cpp:195
 #, kde-format
 msgid "Move Here"
 msgstr "Пересунути сюди"
 
-#: app/fileoperations.cpp:195
+#: app/fileoperations.cpp:196
 #, kde-format
 msgid "Copy Here"
 msgstr "Скопіювати сюди"
 
-#: app/fileoperations.cpp:196
+#: app/fileoperations.cpp:197
 #, kde-format
 msgid "Link Here"
 msgstr "Посилання сюди"
 
-#: app/fileoperations.cpp:198
+#: app/fileoperations.cpp:199
 #, kde-format
 msgid "Cancel"
 msgstr "Скасувати"
@@ -1717,15 +1717,13 @@ msgstr "Синхронізувати"
 #, kde-format
 msgctxt "@action:button"
 msgid "Play Motion Photo"
-msgstr ""
+msgstr "Відтворити рухому фотографію"
 
 #: app/viewmainpage.cpp:359
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Save Image"
+#, kde-format
 msgctxt "@action:button"
 msgid "Back to Image"
-msgstr "Збереження зображення"
+msgstr "Повернутися до зображення"
 
 #: app/viewmainpage.cpp:448
 #, kde-format
@@ -2515,18 +2513,16 @@ msgid "No document selected"
 msgstr "Немає вибраних документів"
 
 #: lib/documentview/videoviewadapter.cpp:415
-#, fuzzy, kde-format
-#| msgid "Loop"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Loop: On"
-msgstr "Цикл"
+msgstr "Цикл: увімкнено"
 
 #: lib/documentview/videoviewadapter.cpp:415
-#, fuzzy, kde-format
-#| msgid "Loop"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Loop: Off"
-msgstr "Цикл"
+msgstr "Цикл: вимкнено"
 
 #: lib/fullscreenbar.cpp:269 lib/statusbartoolbutton.cpp:144
 #, kde-format

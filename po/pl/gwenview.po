@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gwenview\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-27 01:01+0000\n"
+"POT-Creation-Date: 2026-11-29 01:03+0000\n"
 "PO-Revision-Date: 2026-09-27 21:14+0200\n"
 "Last-Translator: Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>\n"
 "Language-Team: pl\n"
@@ -311,13 +311,13 @@ msgstr "Przeglądarka obrazów"
 msgid "Advanced"
 msgstr "Rozszerzone"
 
-#: app/fileoperations.cpp:63
+#: app/fileoperations.cpp:62
 #, kde-format
 msgctxt "@title:window %1 file name"
 msgid "Copy %1"
 msgstr "Skopiuj %1"
 
-#: app/fileoperations.cpp:65
+#: app/fileoperations.cpp:64
 #, kde-format
 msgctxt "@title:window %1 number of images"
 msgid "Copy %1 image"
@@ -326,19 +326,19 @@ msgstr[0] "Skopiuj %1 obraz"
 msgstr[1] "Skopiuj %1 obrazy"
 msgstr[2] "Skopiuj %1 obrazów"
 
-#: app/fileoperations.cpp:67
+#: app/fileoperations.cpp:66
 #, kde-format
 msgctxt "@action:button"
 msgid "Copy"
 msgstr "Skopiuj"
 
-#: app/fileoperations.cpp:71
+#: app/fileoperations.cpp:70
 #, kde-format
 msgctxt "@title:window %1 file name"
 msgid "Move %1"
 msgstr "Przenieś %1"
 
-#: app/fileoperations.cpp:73
+#: app/fileoperations.cpp:72
 #, kde-format
 msgctxt "@title:window %1 number of images"
 msgid "Move %1 image"
@@ -347,19 +347,19 @@ msgstr[0] "Przenieś %1 obraz"
 msgstr[1] "Przenieś %1 obrazy"
 msgstr[2] "Przenieś %1 obrazów"
 
-#: app/fileoperations.cpp:75
+#: app/fileoperations.cpp:74
 #, kde-format
 msgctxt "@action:button"
 msgid "Move"
 msgstr "Przenieś"
 
-#: app/fileoperations.cpp:79
+#: app/fileoperations.cpp:78
 #, kde-format
 msgctxt "@title:window %1 file name"
 msgid "Link %1"
 msgstr "Dowiąż do %1"
 
-#: app/fileoperations.cpp:81
+#: app/fileoperations.cpp:80
 #, kde-format
 msgctxt "@title:window %1 number of images"
 msgid "Link %1 image"
@@ -368,28 +368,28 @@ msgstr[0] "Dowiąż %1 obraz"
 msgstr[1] "Dowiąż %1 obrazy"
 msgstr[2] "Dowiąż %1 obrazów"
 
-#: app/fileoperations.cpp:83
+#: app/fileoperations.cpp:82
 #, kde-format
 msgctxt "@action:button"
 msgid "Link"
 msgstr "Dowiązanie"
 
-#: app/fileoperations.cpp:194
+#: app/fileoperations.cpp:195
 #, kde-format
 msgid "Move Here"
 msgstr "Przenieś tutaj"
 
-#: app/fileoperations.cpp:195
+#: app/fileoperations.cpp:196
 #, kde-format
 msgid "Copy Here"
 msgstr "Skopiuj tutaj"
 
-#: app/fileoperations.cpp:196
+#: app/fileoperations.cpp:197
 #, kde-format
 msgid "Link Here"
 msgstr "Utwórz dowiązanie tutaj"
 
-#: app/fileoperations.cpp:198
+#: app/fileoperations.cpp:199
 #, kde-format
 msgid "Cancel"
 msgstr "Anuluj"

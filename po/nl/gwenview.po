@@ -5,21 +5,21 @@
 # Rinse de Vries <RinseDeVries@home.nl>, 2005.
 # Bram Schoenmakers <bramschoenmakers@kde.nl>, 2006.
 # SPDX-FileCopyrightText: 2008-2009, 2023-2026 Freek de Kruijf <f.de.kruijf@hetnet.nl>
-# Freek de Kruijf <freekdekruijf@kde.nl>, 2009, 2010, 2011, 2012.
+# SPDX-FileCopyrightText: 2009-2012, 2026 Freek de Kruijf <freekdekruijf@kde.nl>
 # Freek de Kruijf <freekdekruijf@kde.nl>, 2011, 2013, 2014, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023.
 msgid ""
 msgstr ""
 "Project-Id-Version: gwenview\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-27 01:01+0000\n"
-"PO-Revision-Date: 2026-09-23 15:02+0200\n"
-"Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
+"POT-Creation-Date: 2026-11-29 01:03+0000\n"
+"PO-Revision-Date: 2026-11-28 14:43+0100\n"
+"Last-Translator: freek <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 26.08.1\n"
+"X-Generator: Lokalize 26.04.1\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
 #, kde-format
@@ -304,13 +304,13 @@ msgstr "Afbeeldingsweergave"
 msgid "Advanced"
 msgstr "Geavanceerd"
 
-#: app/fileoperations.cpp:63
+#: app/fileoperations.cpp:62
 #, kde-format
 msgctxt "@title:window %1 file name"
 msgid "Copy %1"
 msgstr "%1 kopiëren"
 
-#: app/fileoperations.cpp:65
+#: app/fileoperations.cpp:64
 #, kde-format
 msgctxt "@title:window %1 number of images"
 msgid "Copy %1 image"
@@ -318,19 +318,19 @@ msgid_plural "Copy %1 images"
 msgstr[0] "%1 afbeelding kopiëren"
 msgstr[1] "%1 afbeeldingen kopiëren"
 
-#: app/fileoperations.cpp:67
+#: app/fileoperations.cpp:66
 #, kde-format
 msgctxt "@action:button"
 msgid "Copy"
 msgstr "Kopiëren"
 
-#: app/fileoperations.cpp:71
+#: app/fileoperations.cpp:70
 #, kde-format
 msgctxt "@title:window %1 file name"
 msgid "Move %1"
 msgstr "%1 verplaatsen"
 
-#: app/fileoperations.cpp:73
+#: app/fileoperations.cpp:72
 #, kde-format
 msgctxt "@title:window %1 number of images"
 msgid "Move %1 image"
@@ -338,19 +338,19 @@ msgid_plural "Move %1 images"
 msgstr[0] "%1 afbeelding verplaatsen"
 msgstr[1] "%1 afbeeldingen verplaatsen"
 
-#: app/fileoperations.cpp:75
+#: app/fileoperations.cpp:74
 #, kde-format
 msgctxt "@action:button"
 msgid "Move"
 msgstr "Verplaatsen"
 
-#: app/fileoperations.cpp:79
+#: app/fileoperations.cpp:78
 #, kde-format
 msgctxt "@title:window %1 file name"
 msgid "Link %1"
 msgstr "%1 koppelen"
 
-#: app/fileoperations.cpp:81
+#: app/fileoperations.cpp:80
 #, kde-format
 msgctxt "@title:window %1 number of images"
 msgid "Link %1 image"
@@ -358,28 +358,28 @@ msgid_plural "Link %1 images"
 msgstr[0] "%1 afbeelding koppelen"
 msgstr[1] "%1 afbeeldingen koppelen"
 
-#: app/fileoperations.cpp:83
+#: app/fileoperations.cpp:82
 #, kde-format
 msgctxt "@action:button"
 msgid "Link"
 msgstr "Koppelen"
 
-#: app/fileoperations.cpp:194
+#: app/fileoperations.cpp:195
 #, kde-format
 msgid "Move Here"
 msgstr "Hierheen verplaatsen"
 
-#: app/fileoperations.cpp:195
+#: app/fileoperations.cpp:196
 #, kde-format
 msgid "Copy Here"
 msgstr "Hierheen kopiëren"
 
-#: app/fileoperations.cpp:196
+#: app/fileoperations.cpp:197
 #, kde-format
 msgid "Link Here"
 msgstr "Hierheen koppelen"
 
-#: app/fileoperations.cpp:198
+#: app/fileoperations.cpp:199
 #, kde-format
 msgid "Cancel"
 msgstr "Annuleren"
@@ -1694,15 +1694,13 @@ msgstr "Synchroniseren"
 #, kde-format
 msgctxt "@action:button"
 msgid "Play Motion Photo"
-msgstr ""
+msgstr "Bewegingsfoto afspelen"
 
 #: app/viewmainpage.cpp:359
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Save Image"
+#, kde-format
 msgctxt "@action:button"
 msgid "Back to Image"
-msgstr "Afbeelding opslaan"
+msgstr "Terug naar afbeelding"
 
 #: app/viewmainpage.cpp:448
 #, kde-format
@@ -2477,18 +2475,16 @@ msgid "No document selected"
 msgstr "Geen document geselecteerd"
 
 #: lib/documentview/videoviewadapter.cpp:415
-#, fuzzy, kde-format
-#| msgid "Loop"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Loop: On"
-msgstr "Lus"
+msgstr "Lus: aan"
 
 #: lib/documentview/videoviewadapter.cpp:415
-#, fuzzy, kde-format
-#| msgid "Loop"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Loop: Off"
-msgstr "Lus"
+msgstr "Lus: uit"
 
 #: lib/fullscreenbar.cpp:269 lib/statusbartoolbutton.cpp:144
 #, kde-format

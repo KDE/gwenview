@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: KDE Frameworks 5 Applications\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-27 01:01+0000\n"
+"POT-Creation-Date: 2026-11-29 01:03+0000\n"
 "PO-Revision-Date: 2024-10-03 20:40+0700\n"
 "Last-Translator: Wantoyèk <wantoyek@gmail.com>\n"
 "Language-Team: https://t.me/Localizations_KDE_Indonesia\n"
@@ -304,13 +304,13 @@ msgstr "Tampilan Citra"
 msgid "Advanced"
 msgstr "Tingkat-lanjut"
 
-#: app/fileoperations.cpp:63
+#: app/fileoperations.cpp:62
 #, kde-format
 msgctxt "@title:window %1 file name"
 msgid "Copy %1"
 msgstr "Salin %1"
 
-#: app/fileoperations.cpp:65
+#: app/fileoperations.cpp:64
 #, kde-format
 msgctxt "@title:window %1 number of images"
 msgid "Copy %1 image"
@@ -318,19 +318,19 @@ msgid_plural "Copy %1 images"
 msgstr[0] "Sain %1 citra"
 msgstr[1] "Sain %1 citra"
 
-#: app/fileoperations.cpp:67
+#: app/fileoperations.cpp:66
 #, kde-format
 msgctxt "@action:button"
 msgid "Copy"
 msgstr "Salin"
 
-#: app/fileoperations.cpp:71
+#: app/fileoperations.cpp:70
 #, kde-format
 msgctxt "@title:window %1 file name"
 msgid "Move %1"
 msgstr "Pindah %1"
 
-#: app/fileoperations.cpp:73
+#: app/fileoperations.cpp:72
 #, kde-format
 msgctxt "@title:window %1 number of images"
 msgid "Move %1 image"
@@ -338,19 +338,19 @@ msgid_plural "Move %1 images"
 msgstr[0] "Pindah %1 citra"
 msgstr[1] "Pindah %1 citra"
 
-#: app/fileoperations.cpp:75
+#: app/fileoperations.cpp:74
 #, kde-format
 msgctxt "@action:button"
 msgid "Move"
 msgstr "Pindah"
 
-#: app/fileoperations.cpp:79
+#: app/fileoperations.cpp:78
 #, kde-format
 msgctxt "@title:window %1 file name"
 msgid "Link %1"
 msgstr "Taut %1"
 
-#: app/fileoperations.cpp:81
+#: app/fileoperations.cpp:80
 #, kde-format
 msgctxt "@title:window %1 number of images"
 msgid "Link %1 image"
@@ -358,28 +358,28 @@ msgid_plural "Link %1 images"
 msgstr[0] "Tautkan %1 citra"
 msgstr[1] "Tautkan %1 citra"
 
-#: app/fileoperations.cpp:83
+#: app/fileoperations.cpp:82
 #, kde-format
 msgctxt "@action:button"
 msgid "Link"
 msgstr "Taut"
 
-#: app/fileoperations.cpp:194
+#: app/fileoperations.cpp:195
 #, kde-format
 msgid "Move Here"
 msgstr "Pindah Sini"
 
-#: app/fileoperations.cpp:195
+#: app/fileoperations.cpp:196
 #, kde-format
 msgid "Copy Here"
 msgstr "Salin Sini"
 
-#: app/fileoperations.cpp:196
+#: app/fileoperations.cpp:197
 #, kde-format
 msgid "Link Here"
 msgstr "Taut Sini"
 
-#: app/fileoperations.cpp:198
+#: app/fileoperations.cpp:199
 #, kde-format
 msgid "Cancel"
 msgstr "Batal"
