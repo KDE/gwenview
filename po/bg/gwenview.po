@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: gwenview\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 00:11+0000\n"
-"PO-Revision-Date: 2026-09-22 23:31+0200\n"
+"PO-Revision-Date: 2026-11-29 12:11+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.1\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -794,7 +794,7 @@ msgstr "Запазване на изображението"
 #: app/gvcore.cpp:421
 #, kde-format
 msgid "Save using another format"
-msgstr "Запис в друг формат"
+msgstr "Запазване в друг формат"
 
 #: app/gvcore.cpp:423
 #, kde-format
@@ -1381,7 +1381,7 @@ msgstr "Стартиране на прожекция"
 #: app/mainwindow.cpp:1868
 #, kde-format
 msgid "Save All Changes"
-msgstr "Запис на всички промени"
+msgstr "Запазване на всички промени"
 
 #: app/mainwindow.cpp:1869
 #, kde-format
@@ -1532,7 +1532,7 @@ msgstr "Към изображението"
 #: app/savebar.cpp:134
 #, kde-format
 msgid "Save All"
-msgstr "Запис на всички"
+msgstr "Запазване на всички"
 
 #: app/savebar.cpp:135
 #, kde-format
