@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: gwenview\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-29 01:03+0000\n"
-"PO-Revision-Date: 2026-09-26 00:20+0200\n"
+"PO-Revision-Date: 2026-11-27 14:02+0100\n"
 "Last-Translator: Luigi Toscano <luigi.toscano@tiscali.it>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -21,7 +21,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 26.04.0\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -1696,15 +1696,13 @@ msgstr "Sincronizza"
 #, kde-format
 msgctxt "@action:button"
 msgid "Play Motion Photo"
-msgstr ""
+msgstr "Riproduci foto in movimento"
 
 #: app/viewmainpage.cpp:359
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Save Image"
+#, kde-format
 msgctxt "@action:button"
 msgid "Back to Image"
-msgstr "Salva immagine"
+msgstr "Torna all'immagine"
 
 #: app/viewmainpage.cpp:448
 #, kde-format
@@ -2471,18 +2469,16 @@ msgid "No document selected"
 msgstr "Nessun documento selezionato"
 
 #: lib/documentview/videoviewadapter.cpp:415
-#, fuzzy, kde-format
-#| msgid "Loop"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Loop: On"
-msgstr "Ciclo"
+msgstr "In ciclo: abilitato"
 
 #: lib/documentview/videoviewadapter.cpp:415
-#, fuzzy, kde-format
-#| msgid "Loop"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Loop: Off"
-msgstr "Ciclo"
+msgstr "In ciclo: disabilitato"
 
 #: lib/fullscreenbar.cpp:269 lib/statusbartoolbutton.cpp:144
 #, kde-format

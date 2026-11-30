@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: gwenview\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-29 01:03+0000\n"
-"PO-Revision-Date: 2026-09-23 11:29+0200\n"
+"PO-Revision-Date: 2026-11-29 19:50+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || n"
 "%100==4 ? 3 : 0);\n"
 "Translator: Andrej Mernik <andrejm@ubuntu.si>\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -1717,15 +1717,13 @@ msgstr "Uskladi"
 #, kde-format
 msgctxt "@action:button"
 msgid "Play Motion Photo"
-msgstr ""
+msgstr "Predvajaj gibljivo fotografijo"
 
 #: app/viewmainpage.cpp:359
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Save Image"
+#, kde-format
 msgctxt "@action:button"
 msgid "Back to Image"
-msgstr "Shrani sliko"
+msgstr "Nazaj na sliko"
 
 #: app/viewmainpage.cpp:448
 #, kde-format
@@ -2511,18 +2509,16 @@ msgid "No document selected"
 msgstr "Izbran ni noben dokument"
 
 #: lib/documentview/videoviewadapter.cpp:415
-#, fuzzy, kde-format
-#| msgid "Loop"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Loop: On"
-msgstr "Zanka"
+msgstr "Zanka: vključena"
 
 #: lib/documentview/videoviewadapter.cpp:415
-#, fuzzy, kde-format
-#| msgid "Loop"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Loop: Off"
-msgstr "Zanka"
+msgstr "Zanka: Izključena"
 
 #: lib/fullscreenbar.cpp:269 lib/statusbartoolbutton.cpp:144
 #, kde-format
