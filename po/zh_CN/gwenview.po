@@ -1662,15 +1662,13 @@ msgstr "同步"
 #, kde-format
 msgctxt "@action:button"
 msgid "Play Motion Photo"
-msgstr ""
+msgstr "播放动态照片"
 
 #: app/viewmainpage.cpp:359
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Save Image"
+#, kde-format
 msgctxt "@action:button"
 msgid "Back to Image"
-msgstr "保存图像"
+msgstr "返回图像"
 
 #: app/viewmainpage.cpp:448
 #, kde-format
@@ -2395,18 +2393,16 @@ msgid "No document selected"
 msgstr "没有选中图像"
 
 #: lib/documentview/videoviewadapter.cpp:415
-#, fuzzy, kde-format
-#| msgid "Loop"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Loop: On"
-msgstr "循环"
+msgstr "循环播放：开启"
 
 #: lib/documentview/videoviewadapter.cpp:415
-#, fuzzy, kde-format
-#| msgid "Loop"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Loop: Off"
-msgstr "循环"
+msgstr "循环播放：关闭"
 
 #: lib/fullscreenbar.cpp:269 lib/statusbartoolbutton.cpp:144
 #, kde-format

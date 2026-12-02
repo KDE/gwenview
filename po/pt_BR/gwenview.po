@@ -17,7 +17,7 @@ msgstr ""
 "Project-Id-Version: gwenview\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-29 01:03+0000\n"
-"PO-Revision-Date: 2026-11-28 07:22-0300\n"
+"PO-Revision-Date: 2026-12-01 13:04-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -245,7 +245,7 @@ msgstr "Avaliação"
 #, kde-format
 msgctxt "@action:inmenu View"
 msgid "Show Hidden Files"
-msgstr "Mostrar os arquivos ocultos"
+msgstr "Mostrar arquivos ocultos"
 
 #: app/browsemainpage.cpp:209 app/fileopscontextmanageritem.cpp:133
 #: app/mainwindow.cpp:374
