@@ -108,11 +108,11 @@ bool FITSData::loadFITS(QIODevice &buffer)
     case LONG_IMG:
         // Read LONG image as ULONG
         data_type = TULONG;
-        stats.bytesPerPixel = sizeof(int32_t);
+        stats.bytesPerPixel = sizeof(unsigned long);
         break;
     case ULONG_IMG:
         data_type = TULONG;
-        stats.bytesPerPixel = sizeof(uint32_t);
+        stats.bytesPerPixel = sizeof(unsigned long);
         break;
     case FLOAT_IMG:
         data_type = TFLOAT;
@@ -218,7 +218,7 @@ void FITSData::calculateStats(bool refresh)
         break;
 
     case TULONG:
-        runningAverageStdDev<uint32_t>();
+        runningAverageStdDev<unsigned long>();
         break;
 
     case TFLOAT:
@@ -288,7 +288,7 @@ int FITSData::calculateMinMax(bool refresh)
         break;
 
     case TULONG:
-        calculateMinMax<uint32_t>();
+        calculateMinMax<unsigned long>();
         break;
 
     case TFLOAT:
@@ -683,7 +683,7 @@ QImage FITSData::FITSToImage(QIODevice &buffer)
         break;
 
     case TULONG:
-        data.convertToQImage<uint32_t>(dataMin, dataMax, bscale, bzero, fitsImage);
+        data.convertToQImage<unsigned long>(dataMin, dataMax, bscale, bzero, fitsImage);
         break;
 
     case TFLOAT:
