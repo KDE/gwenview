@@ -91,6 +91,10 @@ bool FITSData::loadFITS(QIODevice &buffer)
         return false;
     }
 
+    static_assert(sizeof(uint8_t) == sizeof(unsigned char), "uint8_t must match CFITSIO TBYTE storage");
+    static_assert(sizeof(uint16_t) == sizeof(unsigned short), "uint16_t must match CFITSIO TUSHORT storage");
+    static_assert(sizeof(int64_t) == sizeof(LONGLONG), "int64_t must match CFITSIO TLONGLONG storage");
+
     switch (stats.bitpix) {
     case BYTE_IMG:
         data_type = TBYTE;
