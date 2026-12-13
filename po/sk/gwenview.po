@@ -1702,15 +1702,13 @@ msgstr "Synchronizovať"
 #, kde-format
 msgctxt "@action:button"
 msgid "Play Motion Photo"
-msgstr ""
+msgstr "Chyba siete"
 
 #: app/viewmainpage.cpp:359
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Save Image"
+#, kde-format
 msgctxt "@action:button"
 msgid "Back to Image"
-msgstr "Uložiť obrázok"
+msgstr "Späť na obrázok"
 
 #: app/viewmainpage.cpp:448
 #, kde-format
@@ -2483,18 +2481,16 @@ msgid "No document selected"
 msgstr "Nie je vybraný žiadny dokument"
 
 #: lib/documentview/videoviewadapter.cpp:415
-#, fuzzy, kde-format
-#| msgid "Loop"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Loop: On"
-msgstr "Opakovať"
+msgstr "Opakovanie: zapnuté"
 
 #: lib/documentview/videoviewadapter.cpp:415
-#, fuzzy, kde-format
-#| msgid "Loop"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Loop: Off"
-msgstr "Opakovať"
+msgstr "Opakovanie: vypnuté"
 
 #: lib/fullscreenbar.cpp:269 lib/statusbartoolbutton.cpp:144
 #, kde-format
