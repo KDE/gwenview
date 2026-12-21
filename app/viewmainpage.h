@@ -124,6 +124,8 @@ Q_SIGNALS:
 
     void openDirUrlRequested(const QUrl &);
 
+    void openWithRequested(const QUrl &);
+
     void toggleFullScreenRequested();
 
     void goToBrowseModeRequested();

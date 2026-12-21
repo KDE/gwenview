@@ -155,6 +155,7 @@ Document::Document(const QUrl &url)
     d->mImpl = nullptr;
     d->mUrl = url;
     d->mKeepRawData = false;
+    d->mPageCount = 1;
 }
 
 Document::~Document()
@@ -175,6 +176,7 @@ void Document::reload()
     d->mExiv2Image.reset();
     d->mKind = MimeTypeUtils::KIND_UNKNOWN;
     d->mFormat = QByteArray();
+    d->mPageCount = 1;
     d->mImageMetaInfoModel.setUrl(d->mUrl);
     d->mImageMetaInfoModel.setDates(d->mUrl);
     d->mImageMetaInfoModel.setMimeType(d->mUrl);
@@ -316,6 +318,7 @@ void Document::slotSaveResult(KJob *job)
         d->mUndoStack.setClean();
         auto saveJob = static_cast<SaveJob *>(job);
         d->mUrl = saveJob->newUrl();
+        setPageCount(1);
         d->mImageMetaInfoModel.setUrl(d->mUrl);
         d->mImageMetaInfoModel.setDates(d->mUrl);
         d->mImageMetaInfoModel.setFileSize(d->mUrl);
@@ -332,6 +335,16 @@ void Document::setFormat(const QByteArray &format)
 {
     d->mFormat = format;
     Q_EMIT metaInfoUpdated();
+}
+
+int Document::pageCount() const
+{
+    return d->mPageCount;
+}
+
+void Document::setPageCount(int pageCount)
+{
+    d->mPageCount = pageCount;
 }
 
 MimeTypeUtils::Kind Document::kind() const

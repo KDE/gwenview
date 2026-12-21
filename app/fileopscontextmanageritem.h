@@ -47,6 +47,8 @@ public:
     FileOpsContextManagerItem(Gwenview::ContextManager *manager, QListView *thumbnailView, KActionCollection *actionCollection, KXMLGUIClient *client);
     ~FileOpsContextManagerItem() override;
 
+    void openWithOtherApplication(const QUrl &url);
+
 private Q_SLOTS:
     void updateActions();
     void updatePasteAction();
@@ -70,6 +72,7 @@ private Q_SLOTS:
     void openContainingFolder();
 
 private:
+    void launchApplication(const KService::Ptr &service, const QList<QUrl> &urls);
     QList<QUrl> urlList() const;
     void updateServiceList();
     QMimeData *selectionMimeData();

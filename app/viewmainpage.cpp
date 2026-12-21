@@ -21,10 +21,12 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301, USA.
 #include "config-gwenview.h"
 
 // Qt
+#include <QAction>
 #include <QApplication>
 #include <QCheckBox>
 #include <QItemSelectionModel>
 #include <QMenu>
+#include <QPointer>
 #include <QShortcut>
 #include <QToolButton>
 #include <QVBoxLayout>
@@ -34,6 +36,7 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301, USA.
 #include <KActionCollection>
 #include <KLocalizedString>
 #include <KMessageBox>
+#include <KMessageWidget>
 #include <KModelIndexProxyMapper>
 #include <KSqueezedTextLabel>
 #include <KToggleAction>
@@ -116,6 +119,8 @@ struct ViewMainPagePrivate {
     KModelIndexProxyMapper *mDirModelToBarModelProxyMapper = nullptr;
     QSplitter *mThumbnailSplitter = nullptr;
     QWidget *mAdapterContainer = nullptr;
+    KMessageWidget *mMultiPageWarning = nullptr;
+    QPointer<Document> mWarningDocument;
     DocumentViewController *mDocumentViewController = nullptr;
     QList<DocumentView *> mDocumentViews;
     DocumentViewSynchronizer *mSynchronizer = nullptr;
@@ -185,6 +190,22 @@ struct ViewMainPagePrivate {
         auto adapterContainerLayout = new QVBoxLayout(mAdapterContainer);
         adapterContainerLayout->setContentsMargins(0, 0, 0, 0);
         adapterContainerLayout->setSpacing(0);
+
+        mMultiPageWarning = new KMessageWidget(mAdapterContainer);
+        mMultiPageWarning->setMessageType(KMessageWidget::Warning);
+        mMultiPageWarning->setPosition(KMessageWidget::Position::Header);
+        mMultiPageWarning->setWordWrap(true);
+        mMultiPageWarning->hide();
+        adapterContainerLayout->addWidget(mMultiPageWarning);
+
+        auto openWithAction = new QAction(i18nc("@action:button", "Open With…"), mMultiPageWarning);
+        mMultiPageWarning->addAction(openWithAction);
+        QObject::connect(openWithAction, &QAction::triggered, q, [this]() {
+            if (mWarningDocument) {
+                Q_EMIT q->openWithRequested(mWarningDocument->url());
+            }
+        });
+
         mDocumentViewContainer = new DocumentViewContainer;
         mDocumentViewContainer->setAutoFillBackground(true);
         mDocumentViewContainer->setBackgroundRole(QPalette::Base);
@@ -318,6 +339,7 @@ struct ViewMainPagePrivate {
     void deleteDocumentView(DocumentView *view)
     {
         if (mDocumentViewController->view() == view) {
+            watchMultiPageDocument(nullptr);
             mDocumentViewController->setView(nullptr);
         }
 
@@ -352,6 +374,32 @@ struct ViewMainPagePrivate {
         return mDocumentViewController->view();
     }
 
+    void watchMultiPageDocument(Document *document)
+    {
+        if (mWarningDocument) {
+            QObject::disconnect(mWarningDocument, nullptr, mMultiPageWarning, nullptr);
+        }
+        mWarningDocument = document;
+        mMultiPageWarning->hide();
+        if (!document) {
+            return;
+        }
+
+        auto updateWarning = [warning = mMultiPageWarning, document]() {
+            const int pageCount = document->pageCount();
+            if (pageCount <= 1 || document->loadingState() == Document::LoadingFailed) {
+                warning->hide();
+                return;
+            }
+            warning->setText(i18nc("@info", "This file contains multiple images. Only the first image is displayed."));
+            warning->show();
+        };
+        QObject::connect(document, &Document::metaInfoLoaded, mMultiPageWarning, updateWarning);
+        QObject::connect(document, &Document::saved, mMultiPageWarning, updateWarning);
+        QObject::connect(document, &Document::loadingFailed, mMultiPageWarning, &KMessageWidget::hide);
+        updateWarning();
+    }
+
     void updateMotionPhotoButton(DocumentView *view)
     {
         if (view->isPlayingMotionPhoto()) {
@@ -378,6 +426,7 @@ struct ViewMainPagePrivate {
         }
         view->setCurrent(true);
         mDocumentViewController->setView(view);
+        watchMultiPageDocument(view->document().data());
         mSynchronizer->setCurrentView(view);
         updateMotionPhotoButton(view);
 
@@ -801,6 +850,7 @@ void ViewMainPage::reload()
             return;
         }
     }
+    d->mMultiPageWarning->hide();
     doc->reload();
     // Call openUrl again because DocumentView may need to switch to a new
     // adapter (for example because document was broken and it is not anymore)
@@ -809,6 +859,7 @@ void ViewMainPage::reload()
 
 void ViewMainPage::reset()
 {
+    d->watchMultiPageDocument(nullptr);
     d->mDocumentViewController->reset();
     d->mDocumentViewContainer->reset();
     d->mDocumentViews.clear();

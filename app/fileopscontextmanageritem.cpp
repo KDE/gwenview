@@ -407,17 +407,25 @@ void FileOpsContextManagerItem::openWith(QAction *action)
 {
     Q_ASSERT(action);
     KService::Ptr service;
-    const QList<QUrl> list = urlList();
-
     bool ok;
     int idx = action->data().toInt(&ok);
     GV_RETURN_IF_FAIL(ok);
     if (idx != -1) {
         service = mServiceList.at(idx);
     }
+    launchApplication(service, urlList());
+}
+
+void FileOpsContextManagerItem::openWithOtherApplication(const QUrl &url)
+{
+    launchApplication({}, {url});
+}
+
+void FileOpsContextManagerItem::launchApplication(const KService::Ptr &service, const QList<QUrl> &urls)
+{
     // If service is null, ApplicationLauncherJob will invoke the open-with dialog
     auto job = new KIO::ApplicationLauncherJob(service);
-    job->setUrls(list);
+    job->setUrls(urls);
     job->setUiDelegate(KIO::createDefaultJobUiDelegate(KJobUiDelegate::AutoHandlingEnabled, mGroup));
     job->start();
 }

@@ -95,6 +95,7 @@ struct LoadingDocumentImplPrivate {
     bool mMetaInfoLoaded;
     bool mAnimated;
     bool mDownSampledImageLoaded;
+    int mPageCount;
     QByteArray mFormatHint;
     QByteArray mData;
     QByteArray mFormat;
@@ -235,7 +236,6 @@ struct LoadingDocumentImplPrivate {
 #endif
             reader.setFormat(mFormatHint);
             reader.setDevice(&buffer);
-            mImageSize = reader.size();
 
             if (!reader.canRead()) {
                 qCWarning(GWENVIEW_LIB_LOG) << "QImageReader::read() using format hint" << mFormatHint << "failed:" << reader.errorString();
@@ -254,6 +254,11 @@ struct LoadingDocumentImplPrivate {
             }
 
             mFormat = reader.format();
+
+            if (!reader.supportsAnimation()) {
+                mPageCount = qMax(1, reader.imageCount());
+            }
+            mImageSize = reader.size();
 
             if (mFormat == "jpg") {
                 // if mFormatHint was "jpg", then mFormat is "jpg", but the rest of
@@ -371,6 +376,7 @@ LoadingDocumentImpl::LoadingDocumentImpl(Document *document)
     d->mMetaInfoLoaded = false;
     d->mAnimated = false;
     d->mDownSampledImageLoaded = false;
+    d->mPageCount = 1;
     d->mImageDataInvertedZoom = 0;
 
     connect(&d->mMetaInfoFutureWatcher, &QFutureWatcherBase::finished, this, &LoadingDocumentImpl::slotMetaInfoLoaded);
@@ -501,6 +507,7 @@ void LoadingDocumentImpl::slotMetaInfoLoaded()
 
     setDocumentFormat(d->mFormat);
     setDocumentImageSize(d->mImageSize);
+    setDocumentPageCount(d->mPageCount);
     setDocumentExiv2Image(std::move(d->mExiv2Image));
     setDocumentCmsProfile(d->mCmsProfile);
 

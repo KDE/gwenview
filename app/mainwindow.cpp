@@ -637,6 +637,7 @@ struct MainWindow::Private {
         auto imageOpsItem = new ImageOpsContextManagerItem(mContextManager, q);
 
         auto fileOpsItem = new FileOpsContextManagerItem(mContextManager, mThumbnailView, actionCollection, q);
+        connect(mViewMainPage, &ViewMainPage::openWithRequested, fileOpsItem, &FileOpsContextManagerItem::openWithOtherApplication);
 
         // Fill sidebar
         SideBarPage *page;

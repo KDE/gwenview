@@ -71,6 +71,11 @@ void AbstractDocumentImpl::setDocumentFormat(const QByteArray &format)
     d->mDocument->setFormat(format);
 }
 
+void AbstractDocumentImpl::setDocumentPageCount(int pageCount)
+{
+    d->mDocument->setPageCount(pageCount);
+}
+
 void AbstractDocumentImpl::setDocumentKind(MimeTypeUtils::Kind kind)
 {
     d->mDocument->setKind(kind);

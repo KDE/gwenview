@@ -134,6 +134,8 @@ public:
 
     QByteArray format() const;
 
+    int pageCount() const;
+
     void waitUntilLoaded();
 
     QSize size() const;
@@ -237,6 +239,7 @@ private:
     void setImageInternal(const QImage &);
     void setKind(MimeTypeUtils::Kind);
     void setFormat(const QByteArray &);
+    void setPageCount(int);
     void setSize(const QSize &);
     void setExiv2Image(std::unique_ptr<Exiv2::Image>);
     void setDownSampledImage(const QImage &, int invertedZoom);

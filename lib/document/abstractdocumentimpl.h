@@ -113,6 +113,7 @@ protected:
     void setDocumentImageSize(const QSize &size);
     void setDocumentKind(MimeTypeUtils::Kind);
     void setDocumentFormat(const QByteArray &format);
+    void setDocumentPageCount(int pageCount);
     void setDocumentExiv2Image(std::unique_ptr<Exiv2::Image>);
     void setDocumentDownSampledImage(const QImage &, int invertedZoom);
     void setDocumentCmsProfile(const Cms::Profile::Ptr &profile);
