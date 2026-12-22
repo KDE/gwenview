@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 01:03+0000\n"
+"POT-Creation-Date: 2026-12-22 00:59+0000\n"
 "PO-Revision-Date: 2011-07-22 16:56+0200\n"
 "Last-Translator: Marko Dimjašević <marko@dimjasevic.net>\n"
 "Language-Team: Croatian <kde-croatia-list@lists.sourceforge.net>\n"
@@ -137,7 +137,7 @@ msgctxt "@action:inmenu a spacer that aligns toolbar buttons with the sidebar"
 msgid "Sidebar Alignment Spacer"
 msgstr ""
 
-#: app/browsemainpage.cpp:151 app/mainwindow.cpp:375 app/viewmainpage.cpp:445
+#: app/browsemainpage.cpp:151 app/mainwindow.cpp:375 app/viewmainpage.cpp:494
 #: lib/documentview/documentviewcontroller.cpp:56
 #, kde-format
 msgctxt "@title actions category - means actions changing smth in interface"
@@ -679,7 +679,7 @@ msgctxt "@info:tooltip"
 msgid "Configure full screen mode"
 msgstr "Podesi način preko cijelog zaslona"
 
-#: app/fullscreencontent.cpp:551 app/viewmainpage.cpp:424
+#: app/fullscreencontent.cpp:551 app/viewmainpage.cpp:473
 #, kde-format
 msgctxt "@info:status %1 current document index, %2 total documents"
 msgid "%1 of %2"
@@ -1394,27 +1394,27 @@ msgstr "Vrati"
 msgid "Undo"
 msgstr "Poništi"
 
-#: app/mainwindow.cpp:643
+#: app/mainwindow.cpp:644
 #, kde-format
 msgid "Folders"
 msgstr "Mape"
 
-#: app/mainwindow.cpp:649
+#: app/mainwindow.cpp:650
 #, kde-format
 msgid "Information"
 msgstr "Informacije"
 
-#: app/mainwindow.cpp:688
+#: app/mainwindow.cpp:689
 #, kde-format
 msgid "Operations"
 msgstr "Postupci"
 
-#: app/mainwindow.cpp:957
+#: app/mainwindow.cpp:958
 #, kde-format
 msgid "Viewing media"
 msgstr ""
 
-#: app/mainwindow.cpp:1443
+#: app/mainwindow.cpp:1444
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "Sidebar"
@@ -1422,7 +1422,7 @@ msgctxt "@info:tooltip"
 msgid "Hide sidebar"
 msgstr "Bočna traka"
 
-#: app/mainwindow.cpp:1443
+#: app/mainwindow.cpp:1444
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "Sidebar"
@@ -1430,40 +1430,40 @@ msgctxt "@info:tooltip"
 msgid "Show sidebar"
 msgstr "Bočna traka"
 
-#: app/mainwindow.cpp:1793
+#: app/mainwindow.cpp:1794
 #, kde-format
 msgctxt "@title:window"
 msgid "Open Image"
 msgstr "Otvori sliku"
 
-#: app/mainwindow.cpp:1854
+#: app/mainwindow.cpp:1855
 #, fuzzy, kde-format
 #| msgid "Slideshow"
 msgid "Pause Slideshow"
 msgstr "Prezentacija"
 
-#: app/mainwindow.cpp:1857
+#: app/mainwindow.cpp:1858
 #, fuzzy, kde-format
 #| msgid "Slideshow"
 msgid "Resume Slideshow"
 msgstr "Prezentacija"
 
-#: app/mainwindow.cpp:1857
+#: app/mainwindow.cpp:1858
 #, kde-format
 msgid "Start Slideshow"
 msgstr "Pokreni prezentaciju"
 
-#: app/mainwindow.cpp:1870
+#: app/mainwindow.cpp:1871
 #, kde-format
 msgid "Save All Changes"
 msgstr "Spremi sve promjene"
 
-#: app/mainwindow.cpp:1871
+#: app/mainwindow.cpp:1872
 #, kde-format
 msgid "Discard Changes"
 msgstr "Odbaci promjene"
 
-#: app/mainwindow.cpp:1872
+#: app/mainwindow.cpp:1873
 #, kde-format
 msgid "One image has been modified."
 msgid_plural "%1 images have been modified."
@@ -1471,52 +1471,52 @@ msgstr[0] "Izmijenjena je %1 slika."
 msgstr[1] "Izmijenjene su %1 slike."
 msgstr[2] "Izmijenjeno je %1 slika."
 
-#: app/mainwindow.cpp:1873
+#: app/mainwindow.cpp:1874
 #, kde-format
 msgid "If you quit now, your changes will be lost."
 msgstr "Ako sada izađete, vaše promjene će biti izgubljene."
 
-#: app/mainwindow.cpp:1916
+#: app/mainwindow.cpp:1917
 #, kde-format
 msgid ""
 "This will hide the menu bar completely. You can show it again by typing %1."
 msgstr ""
 
-#: app/mainwindow.cpp:1919
+#: app/mainwindow.cpp:1920
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "Sidebar"
 msgid "Hide menu bar"
 msgstr "Bočna traka"
 
-#: app/mainwindow.cpp:2140
+#: app/mainwindow.cpp:2141
 #, kde-format
 msgid "You reached the first document, what do you want to do?"
 msgstr ""
 
-#: app/mainwindow.cpp:2141 app/mainwindow.cpp:2155
+#: app/mainwindow.cpp:2142 app/mainwindow.cpp:2156
 #, kde-format
 msgid "Stay There"
 msgstr ""
 
-#: app/mainwindow.cpp:2142
+#: app/mainwindow.cpp:2143
 #, fuzzy, kde-format
 #| msgid "Go to Last Image"
 msgid "Go to the Last Document"
 msgstr "Pomakni se na posljednju sliku"
 
-#: app/mainwindow.cpp:2143 app/mainwindow.cpp:2157
+#: app/mainwindow.cpp:2144 app/mainwindow.cpp:2158
 #, fuzzy, kde-format
 #| msgid "Go back to the original"
 msgid "Go Back to the Document List"
 msgstr "Vrati se na izvorno"
 
-#: app/mainwindow.cpp:2154
+#: app/mainwindow.cpp:2155
 #, kde-format
 msgid "You reached the last document, what do you want to do?"
 msgstr ""
 
-#: app/mainwindow.cpp:2156
+#: app/mainwindow.cpp:2157
 #, fuzzy, kde-format
 #| msgid "Go to First Image"
 msgid "Go to the First Document"
@@ -1778,18 +1778,31 @@ msgstr ""
 "Pregledavanje po oznakama nije dostupno. Provjerite je li Nepomuk ispravno "
 "instaliran na vaše računalo."
 
-#: app/viewmainpage.cpp:150 app/viewmainpage.cpp:472
+#: app/viewmainpage.cpp:155 app/viewmainpage.cpp:521
 #, kde-format
 msgid "Synchronize"
 msgstr "Sinkroniziraj"
 
-#: app/viewmainpage.cpp:176 app/viewmainpage.cpp:363
+#: app/viewmainpage.cpp:181 app/viewmainpage.cpp:411
 #, kde-format
 msgctxt "@action:button"
 msgid "Play Motion Photo"
 msgstr ""
 
-#: app/viewmainpage.cpp:359
+#: app/viewmainpage.cpp:201
+#, fuzzy, kde-format
+#| msgid "Open With"
+msgctxt "@action:button"
+msgid "Open With…"
+msgstr "Otvori s"
+
+#: app/viewmainpage.cpp:394
+#, kde-format
+msgctxt "@info"
+msgid "This file contains multiple images. Only the first image is displayed."
+msgstr ""
+
+#: app/viewmainpage.cpp:407
 #, fuzzy, kde-format
 #| msgctxt "@title:window"
 #| msgid "Open Image"
@@ -1797,14 +1810,14 @@ msgctxt "@action:button"
 msgid "Back to Image"
 msgstr "Otvori sliku"
 
-#: app/viewmainpage.cpp:448
+#: app/viewmainpage.cpp:497
 #, fuzzy, kde-format
 #| msgid "Show thumbnails"
 msgid "Show Thumbnails"
 msgstr "Prikaži sličice"
 
 #. i18n: For languages that are read right to left, "right side" refers to the left side in this context.
-#: app/viewmainpage.cpp:451
+#: app/viewmainpage.cpp:500
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -1816,20 +1829,20 @@ msgid ""
 "in the settings</link>.</para>"
 msgstr ""
 
-#: app/viewmainpage.cpp:603
+#: app/viewmainpage.cpp:652
 #, fuzzy, kde-format
 #| msgid "Background color:"
 msgctxt "@item:inmenu"
 msgid "Background Color Mode"
 msgstr "Pozadinska boja:"
 
-#: app/viewmainpage.cpp:795
+#: app/viewmainpage.cpp:844
 #, kde-format
 msgctxt "@action:button"
 msgid "Discard Changes and Reload"
 msgstr "Odbaci promjene i ponovno učitaj"
 
-#: app/viewmainpage.cpp:797
+#: app/viewmainpage.cpp:846
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -2383,13 +2396,13 @@ msgctxt "@option:check"
 msgid "Preserve aspect ratio"
 msgstr "Sačuvaj omjer"
 
-#: lib/document/document.cpp:301
+#: lib/document/document.cpp:303
 #, kde-format
 msgctxt "@info"
 msgid "Gwenview cannot save this kind of documents."
 msgstr "Gwenview ne može spremiti ovu vrstu dokumenata."
 
-#: lib/document/loadingdocumentimpl.cpp:140
+#: lib/document/loadingdocumentimpl.cpp:141
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -2397,19 +2410,19 @@ msgid ""
 "package to gain support for a wider range of media types."
 msgstr ""
 
-#: lib/document/loadingdocumentimpl.cpp:405
+#: lib/document/loadingdocumentimpl.cpp:411
 #, kde-format
 msgctxt "@info"
 msgid "Could not open file %1"
 msgstr "Ne mogu otvoriti datoteku %1"
 
-#: lib/document/loadingdocumentimpl.cpp:496
+#: lib/document/loadingdocumentimpl.cpp:502
 #, kde-format
 msgctxt "@info"
 msgid "Loading meta information failed."
 msgstr "Neuspjelo učitavanje metainformacija."
 
-#: lib/document/loadingdocumentimpl.cpp:522
+#: lib/document/loadingdocumentimpl.cpp:529
 #, kde-format
 msgctxt "@info"
 msgid "Loading image failed."

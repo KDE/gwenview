@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gwenview\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 01:03+0000\n"
+"POT-Creation-Date: 2026-12-22 00:59+0000\n"
 "PO-Revision-Date: 2026-11-28 09:12+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -143,7 +143,7 @@ msgctxt "@action:inmenu a spacer that aligns toolbar buttons with the sidebar"
 msgid "Sidebar Alignment Spacer"
 msgstr "Espaiador d'alineació de la barra lateral"
 
-#: app/browsemainpage.cpp:151 app/mainwindow.cpp:375 app/viewmainpage.cpp:445
+#: app/browsemainpage.cpp:151 app/mainwindow.cpp:375 app/viewmainpage.cpp:494
 #: lib/documentview/documentviewcontroller.cpp:56
 #, kde-format
 msgctxt "@title actions category - means actions changing smth in interface"
@@ -652,7 +652,7 @@ msgctxt "@info:tooltip"
 msgid "Configure full screen mode"
 msgstr "Configuració del mode de pantalla completa"
 
-#: app/fullscreencontent.cpp:551 app/viewmainpage.cpp:424
+#: app/fullscreencontent.cpp:551 app/viewmainpage.cpp:473
 #, kde-format
 msgctxt "@info:status %1 current document index, %2 total documents"
 msgid "%1 of %2"
@@ -1329,82 +1329,82 @@ msgstr "Refés"
 msgid "Undo"
 msgstr "Desfés"
 
-#: app/mainwindow.cpp:643
+#: app/mainwindow.cpp:644
 #, kde-format
 msgid "Folders"
 msgstr "Carpetes"
 
-#: app/mainwindow.cpp:649
+#: app/mainwindow.cpp:650
 #, kde-format
 msgid "Information"
 msgstr "Informació"
 
-#: app/mainwindow.cpp:688
+#: app/mainwindow.cpp:689
 #, kde-format
 msgid "Operations"
 msgstr "Operacions"
 
-#: app/mainwindow.cpp:957
+#: app/mainwindow.cpp:958
 #, kde-format
 msgid "Viewing media"
 msgstr "Visualització multimèdia"
 
-#: app/mainwindow.cpp:1443
+#: app/mainwindow.cpp:1444
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Hide sidebar"
 msgstr "Oculta la barra lateral"
 
-#: app/mainwindow.cpp:1443
+#: app/mainwindow.cpp:1444
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show sidebar"
 msgstr "Mostra la barra lateral"
 
-#: app/mainwindow.cpp:1793
+#: app/mainwindow.cpp:1794
 #, kde-format
 msgctxt "@title:window"
 msgid "Open Image"
 msgstr "Obre una imatge"
 
-#: app/mainwindow.cpp:1854
+#: app/mainwindow.cpp:1855
 #, kde-format
 msgid "Pause Slideshow"
 msgstr "Fes pausa en la presentació de diapositives"
 
-#: app/mainwindow.cpp:1857
+#: app/mainwindow.cpp:1858
 #, kde-format
 msgid "Resume Slideshow"
 msgstr "Reprèn la presentació de diapositives"
 
-#: app/mainwindow.cpp:1857
+#: app/mainwindow.cpp:1858
 #, kde-format
 msgid "Start Slideshow"
 msgstr "Inicia la presentació de diapositives"
 
-#: app/mainwindow.cpp:1870
+#: app/mainwindow.cpp:1871
 #, kde-format
 msgid "Save All Changes"
 msgstr "Desa tots els canvis"
 
-#: app/mainwindow.cpp:1871
+#: app/mainwindow.cpp:1872
 #, kde-format
 msgid "Discard Changes"
 msgstr "Descarta els canvis"
 
-#: app/mainwindow.cpp:1872
+#: app/mainwindow.cpp:1873
 #, kde-format
 msgid "One image has been modified."
 msgid_plural "%1 images have been modified."
 msgstr[0] "S'ha modificat una imatge."
 msgstr[1] "S'han modificat %1 imatges."
 
-#: app/mainwindow.cpp:1873
+#: app/mainwindow.cpp:1874
 #, kde-format
 msgid "If you quit now, your changes will be lost."
 msgstr "Si sortiu ara, els canvis es perdran."
 
-#: app/mainwindow.cpp:1916
+#: app/mainwindow.cpp:1917
 #, kde-format
 msgid ""
 "This will hide the menu bar completely. You can show it again by typing %1."
@@ -1412,37 +1412,37 @@ msgstr ""
 "Això ocultarà completament la barra de menús. La podeu tornar a mostrar "
 "prement %1."
 
-#: app/mainwindow.cpp:1919
+#: app/mainwindow.cpp:1920
 #, kde-format
 msgid "Hide menu bar"
 msgstr "Oculta la barra de menús"
 
-#: app/mainwindow.cpp:2140
+#: app/mainwindow.cpp:2141
 #, kde-format
 msgid "You reached the first document, what do you want to do?"
 msgstr "Heu arribat al primer document. Què voleu fer?"
 
-#: app/mainwindow.cpp:2141 app/mainwindow.cpp:2155
+#: app/mainwindow.cpp:2142 app/mainwindow.cpp:2156
 #, kde-format
 msgid "Stay There"
 msgstr "Canvia allí"
 
-#: app/mainwindow.cpp:2142
+#: app/mainwindow.cpp:2143
 #, kde-format
 msgid "Go to the Last Document"
 msgstr "Ves al darrer document"
 
-#: app/mainwindow.cpp:2143 app/mainwindow.cpp:2157
+#: app/mainwindow.cpp:2144 app/mainwindow.cpp:2158
 #, kde-format
 msgid "Go Back to the Document List"
 msgstr "Torna a la llista de documents"
 
-#: app/mainwindow.cpp:2154
+#: app/mainwindow.cpp:2155
 #, kde-format
 msgid "You reached the last document, what do you want to do?"
 msgstr "Heu arribat al darrer document. Què voleu fer?"
 
-#: app/mainwindow.cpp:2156
+#: app/mainwindow.cpp:2157
 #, kde-format
 msgid "Go to the First Document"
 msgstr "Ves al primer document"
@@ -1685,30 +1685,43 @@ msgstr ""
 "No està disponible la navegació per les etiquetes. Comproveu que el Nepomuk "
 "estigui instal·lat correctament a l'ordinador."
 
-#: app/viewmainpage.cpp:150 app/viewmainpage.cpp:472
+#: app/viewmainpage.cpp:155 app/viewmainpage.cpp:521
 #, kde-format
 msgid "Synchronize"
 msgstr "Sincronitza"
 
-#: app/viewmainpage.cpp:176 app/viewmainpage.cpp:363
+#: app/viewmainpage.cpp:181 app/viewmainpage.cpp:411
 #, kde-format
 msgctxt "@action:button"
 msgid "Play Motion Photo"
 msgstr "Reprodueix una foto amb moviment"
 
-#: app/viewmainpage.cpp:359
+#: app/viewmainpage.cpp:201
+#, fuzzy, kde-format
+#| msgid "Open With"
+msgctxt "@action:button"
+msgid "Open With…"
+msgstr "Obre amb"
+
+#: app/viewmainpage.cpp:394
+#, kde-format
+msgctxt "@info"
+msgid "This file contains multiple images. Only the first image is displayed."
+msgstr ""
+
+#: app/viewmainpage.cpp:407
 #, kde-format
 msgctxt "@action:button"
 msgid "Back to Image"
 msgstr "Torna a la imatge"
 
-#: app/viewmainpage.cpp:448
+#: app/viewmainpage.cpp:497
 #, kde-format
 msgid "Show Thumbnails"
 msgstr "Mostra les miniatures"
 
 #. i18n: For languages that are read right to left, "right side" refers to the left side in this context.
-#: app/viewmainpage.cpp:451
+#: app/viewmainpage.cpp:500
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -1727,19 +1740,19 @@ msgstr ""
 "d'imatges; <link url='%1'>configureu aquestes opcions a l'arranjament</link>."
 "</para>"
 
-#: app/viewmainpage.cpp:603
+#: app/viewmainpage.cpp:652
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Background Color Mode"
 msgstr "Mode del color de fons"
 
-#: app/viewmainpage.cpp:795
+#: app/viewmainpage.cpp:844
 #, kde-format
 msgctxt "@action:button"
 msgid "Discard Changes and Reload"
 msgstr "Descarta els canvis i torna a carregar"
 
-#: app/viewmainpage.cpp:797
+#: app/viewmainpage.cpp:846
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -2269,13 +2282,13 @@ msgctxt "@option:check"
 msgid "Preserve aspect ratio"
 msgstr "Mantén la relació d'aspecte"
 
-#: lib/document/document.cpp:301
+#: lib/document/document.cpp:303
 #, kde-format
 msgctxt "@info"
 msgid "Gwenview cannot save this kind of documents."
 msgstr "El Gwenview no pot desar aquesta classe de documents."
 
-#: lib/document/loadingdocumentimpl.cpp:140
+#: lib/document/loadingdocumentimpl.cpp:141
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -2286,19 +2299,19 @@ msgstr ""
 "«kimageformats» per a aconseguir suport per a un ventall més ampli de tipus "
 "d'elements multimèdia."
 
-#: lib/document/loadingdocumentimpl.cpp:405
+#: lib/document/loadingdocumentimpl.cpp:411
 #, kde-format
 msgctxt "@info"
 msgid "Could not open file %1"
 msgstr "No s'ha pogut obrir el fitxer %1"
 
-#: lib/document/loadingdocumentimpl.cpp:496
+#: lib/document/loadingdocumentimpl.cpp:502
 #, kde-format
 msgctxt "@info"
 msgid "Loading meta information failed."
 msgstr "Ha fallat en carregar la meta-informació."
 
-#: lib/document/loadingdocumentimpl.cpp:522
+#: lib/document/loadingdocumentimpl.cpp:529
 #, kde-format
 msgctxt "@info"
 msgid "Loading image failed."

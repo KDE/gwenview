@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gwenview\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 01:03+0000\n"
-"PO-Revision-Date: 2026-10-10 12:35+0200\n"
+"POT-Creation-Date: 2026-12-22 00:59+0000\n"
+"PO-Revision-Date: 2026-12-15 19:55+0100\n"
 "Last-Translator: Karl Ove Hufthammer <karl@huftis.org>\n"
 "Language-Team: Norwegian Nynorsk <l10n-no@nuug.no>\n"
 "Language: nn\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.11.70\n"
+"X-Generator: Lokalize 27.03.70\n"
 "X-Environment: kde\n"
 "X-Accelerator-Marker: &\n"
 "X-Text-Markup: kde4\n"
@@ -140,7 +140,7 @@ msgid "Sidebar Alignment Spacer"
 msgstr "Mellomrom for sidestolpe"
 
 # unreviewed-context
-#: app/browsemainpage.cpp:151 app/mainwindow.cpp:375 app/viewmainpage.cpp:445
+#: app/browsemainpage.cpp:151 app/mainwindow.cpp:375 app/viewmainpage.cpp:494
 #: lib/documentview/documentviewcontroller.cpp:56
 #, kde-format
 msgctxt "@title actions category - means actions changing smth in interface"
@@ -651,7 +651,7 @@ msgctxt "@info:tooltip"
 msgid "Configure full screen mode"
 msgstr "Set opp fullskjermsmodus"
 
-#: app/fullscreencontent.cpp:551 app/viewmainpage.cpp:424
+#: app/fullscreencontent.cpp:551 app/viewmainpage.cpp:473
 #, kde-format
 msgctxt "@info:status %1 current document index, %2 total documents"
 msgid "%1 of %2"
@@ -1331,119 +1331,119 @@ msgstr "Gjer om"
 msgid "Undo"
 msgstr "Angra"
 
-#: app/mainwindow.cpp:643
+#: app/mainwindow.cpp:644
 #, kde-format
 msgid "Folders"
 msgstr "Mapper"
 
-#: app/mainwindow.cpp:649
+#: app/mainwindow.cpp:650
 #, kde-format
 msgid "Information"
 msgstr "Informasjon"
 
-#: app/mainwindow.cpp:688
+#: app/mainwindow.cpp:689
 #, kde-format
 msgid "Operations"
 msgstr "Operasjonar"
 
-#: app/mainwindow.cpp:957
+#: app/mainwindow.cpp:958
 #, kde-format
 msgid "Viewing media"
 msgstr "Medievising"
 
-#: app/mainwindow.cpp:1443
+#: app/mainwindow.cpp:1444
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Hide sidebar"
 msgstr "Gøym sidestolpe"
 
-#: app/mainwindow.cpp:1443
+#: app/mainwindow.cpp:1444
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show sidebar"
 msgstr "Vis sidestolpe"
 
-#: app/mainwindow.cpp:1793
+#: app/mainwindow.cpp:1794
 #, kde-format
 msgctxt "@title:window"
 msgid "Open Image"
 msgstr "Opna bilete"
 
-#: app/mainwindow.cpp:1854
+#: app/mainwindow.cpp:1855
 #, kde-format
 msgid "Pause Slideshow"
 msgstr "Pausa lysbiletvising"
 
-#: app/mainwindow.cpp:1857
+#: app/mainwindow.cpp:1858
 #, kde-format
 msgid "Resume Slideshow"
 msgstr "Hald fram lysbiletvising"
 
-#: app/mainwindow.cpp:1857
+#: app/mainwindow.cpp:1858
 #, kde-format
 msgid "Start Slideshow"
 msgstr "Start lysbiletvising"
 
-#: app/mainwindow.cpp:1870
+#: app/mainwindow.cpp:1871
 #, kde-format
 msgid "Save All Changes"
 msgstr "Lagra alle endringane"
 
-#: app/mainwindow.cpp:1871
+#: app/mainwindow.cpp:1872
 #, kde-format
 msgid "Discard Changes"
 msgstr "Forkast endringane"
 
-#: app/mainwindow.cpp:1872
+#: app/mainwindow.cpp:1873
 #, kde-format
 msgid "One image has been modified."
 msgid_plural "%1 images have been modified."
 msgstr[0] "Eitt bilete er endra."
 msgstr[1] "%1 bilete er endra."
 
-#: app/mainwindow.cpp:1873
+#: app/mainwindow.cpp:1874
 #, kde-format
 msgid "If you quit now, your changes will be lost."
 msgstr "Dersom du avsluttar no, går endringane tapt."
 
 # %1 er for eksempel «Ctrl + M».
-#: app/mainwindow.cpp:1916
+#: app/mainwindow.cpp:1917
 #, kde-format
 msgid ""
 "This will hide the menu bar completely. You can show it again by typing %1."
 msgstr "Dette vil gøyma menylinja heilt. Du kan visa ho att ved å trykkja %1."
 
-#: app/mainwindow.cpp:1919
+#: app/mainwindow.cpp:1920
 #, kde-format
 msgid "Hide menu bar"
 msgstr "Gøym menylinje"
 
-#: app/mainwindow.cpp:2140
+#: app/mainwindow.cpp:2141
 #, kde-format
 msgid "You reached the first document, what do you want to do?"
 msgstr "Du nådde det første dokumentet. Kva vil du gjera?"
 
-#: app/mainwindow.cpp:2141 app/mainwindow.cpp:2155
+#: app/mainwindow.cpp:2142 app/mainwindow.cpp:2156
 #, kde-format
 msgid "Stay There"
 msgstr "Vert verande"
 
-#: app/mainwindow.cpp:2142
+#: app/mainwindow.cpp:2143
 #, kde-format
 msgid "Go to the Last Document"
 msgstr "Gå til det siste dokumentet"
 
-#: app/mainwindow.cpp:2143 app/mainwindow.cpp:2157
+#: app/mainwindow.cpp:2144 app/mainwindow.cpp:2158
 #, kde-format
 msgid "Go Back to the Document List"
 msgstr "Gå tilbake til dokumentoversikta"
 
-#: app/mainwindow.cpp:2154
+#: app/mainwindow.cpp:2155
 #, kde-format
 msgid "You reached the last document, what do you want to do?"
 msgstr "Du nådde det siste dokumentet. Kva vil du gjera?"
 
-#: app/mainwindow.cpp:2156
+#: app/mainwindow.cpp:2157
 #, kde-format
 msgid "Go to the First Document"
 msgstr "Gå til det første dokumentet"
@@ -1686,30 +1686,43 @@ msgstr ""
 "Det er ikkje mogleg å bla gjennom etter merkelappar. Sjå til at Nepomuk er "
 "rett installert."
 
-#: app/viewmainpage.cpp:150 app/viewmainpage.cpp:472
+#: app/viewmainpage.cpp:155 app/viewmainpage.cpp:521
 #, kde-format
 msgid "Synchronize"
 msgstr "Synkroniser"
 
-#: app/viewmainpage.cpp:176 app/viewmainpage.cpp:363
+#: app/viewmainpage.cpp:181 app/viewmainpage.cpp:411
 #, kde-format
 msgctxt "@action:button"
 msgid "Play Motion Photo"
+msgstr "Spel av rørslefoto"
+
+#: app/viewmainpage.cpp:201
+#, fuzzy, kde-format
+#| msgid "Open With"
+msgctxt "@action:button"
+msgid "Open With…"
+msgstr "Opna med"
+
+#: app/viewmainpage.cpp:394
+#, kde-format
+msgctxt "@info"
+msgid "This file contains multiple images. Only the first image is displayed."
 msgstr ""
 
-#: app/viewmainpage.cpp:359
+#: app/viewmainpage.cpp:407
 #, kde-format
 msgctxt "@action:button"
 msgid "Back to Image"
-msgstr ""
+msgstr "Tilbake til biletet"
 
-#: app/viewmainpage.cpp:448
+#: app/viewmainpage.cpp:497
 #, kde-format
 msgid "Show Thumbnails"
 msgstr "Vis miniatyrbilete"
 
 #. i18n: For languages that are read right to left, "right side" refers to the left side in this context.
-#: app/viewmainpage.cpp:451
+#: app/viewmainpage.cpp:500
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -1726,19 +1739,19 @@ msgstr ""
 "kan velja å heller visa feltet på høgre side, eller med fleire rader. <link "
 "url='%1'>Set opp dette i innstillingane</link>.</para>"
 
-#: app/viewmainpage.cpp:603
+#: app/viewmainpage.cpp:652
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Background Color Mode"
 msgstr "Bakgrunnsfarge-modus"
 
-#: app/viewmainpage.cpp:795
+#: app/viewmainpage.cpp:844
 #, kde-format
 msgctxt "@action:button"
 msgid "Discard Changes and Reload"
 msgstr "Forkast endringar og oppdater"
 
-#: app/viewmainpage.cpp:797
+#: app/viewmainpage.cpp:846
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -2263,13 +2276,13 @@ msgctxt "@option:check"
 msgid "Preserve aspect ratio"
 msgstr "Hald fast breidd/høgd-forhold"
 
-#: lib/document/document.cpp:301
+#: lib/document/document.cpp:303
 #, kde-format
 msgctxt "@info"
 msgid "Gwenview cannot save this kind of documents."
 msgstr "Gwenview kan ikkje redigera denne typen dokument."
 
-#: lib/document/loadingdocumentimpl.cpp:140
+#: lib/document/loadingdocumentimpl.cpp:141
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -2279,19 +2292,19 @@ msgstr ""
 "Gwenview kan ikkje visa dokument av typen %1. Installer pakken "
 "«kimageformats» for støtte for fleire bilet-/medietypar."
 
-#: lib/document/loadingdocumentimpl.cpp:405
+#: lib/document/loadingdocumentimpl.cpp:411
 #, kde-format
 msgctxt "@info"
 msgid "Could not open file %1"
 msgstr "Klarte ikkje opna fila %1"
 
-#: lib/document/loadingdocumentimpl.cpp:496
+#: lib/document/loadingdocumentimpl.cpp:502
 #, kde-format
 msgctxt "@info"
 msgid "Loading meta information failed."
 msgstr "Klarte ikkje lasta inn metainformasjon."
 
-#: lib/document/loadingdocumentimpl.cpp:522
+#: lib/document/loadingdocumentimpl.cpp:529
 #, kde-format
 msgctxt "@info"
 msgid "Loading image failed."
@@ -2464,13 +2477,13 @@ msgstr "Ingen dokument er merkte"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Loop: On"
-msgstr ""
+msgstr "Repeter: på"
 
 #: lib/documentview/videoviewadapter.cpp:415
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Loop: Off"
-msgstr ""
+msgstr "Repeter: av"
 
 #: lib/fullscreenbar.cpp:269 lib/statusbartoolbutton.cpp:144
 #, kde-format

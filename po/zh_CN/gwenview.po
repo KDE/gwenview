@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 01:03+0000\n"
+"POT-Creation-Date: 2026-12-22 00:59+0000\n"
 "PO-Revision-Date: 2024-04-22 15:59\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -133,7 +133,7 @@ msgctxt "@action:inmenu a spacer that aligns toolbar buttons with the sidebar"
 msgid "Sidebar Alignment Spacer"
 msgstr "侧边栏对齐占位符"
 
-#: app/browsemainpage.cpp:151 app/mainwindow.cpp:375 app/viewmainpage.cpp:445
+#: app/browsemainpage.cpp:151 app/mainwindow.cpp:375 app/viewmainpage.cpp:494
 #: lib/documentview/documentviewcontroller.cpp:56
 #, kde-format
 msgctxt "@title actions category - means actions changing smth in interface"
@@ -636,7 +636,7 @@ msgctxt "@info:tooltip"
 msgid "Configure full screen mode"
 msgstr "配置全屏模式"
 
-#: app/fullscreencontent.cpp:551 app/viewmainpage.cpp:424
+#: app/fullscreencontent.cpp:551 app/viewmainpage.cpp:473
 #, kde-format
 msgctxt "@info:status %1 current document index, %2 total documents"
 msgid "%1 of %2"
@@ -1306,117 +1306,117 @@ msgstr "重做"
 msgid "Undo"
 msgstr "撤销"
 
-#: app/mainwindow.cpp:643
+#: app/mainwindow.cpp:644
 #, kde-format
 msgid "Folders"
 msgstr "文件夹"
 
-#: app/mainwindow.cpp:649
+#: app/mainwindow.cpp:650
 #, kde-format
 msgid "Information"
 msgstr "信息"
 
-#: app/mainwindow.cpp:688
+#: app/mainwindow.cpp:689
 #, kde-format
 msgid "Operations"
 msgstr "操作"
 
-#: app/mainwindow.cpp:957
+#: app/mainwindow.cpp:958
 #, kde-format
 msgid "Viewing media"
 msgstr "正在查看媒体"
 
-#: app/mainwindow.cpp:1443
+#: app/mainwindow.cpp:1444
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Hide sidebar"
 msgstr "隐藏侧边栏"
 
-#: app/mainwindow.cpp:1443
+#: app/mainwindow.cpp:1444
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show sidebar"
 msgstr "显示侧边栏"
 
-#: app/mainwindow.cpp:1793
+#: app/mainwindow.cpp:1794
 #, kde-format
 msgctxt "@title:window"
 msgid "Open Image"
 msgstr "打开图像"
 
-#: app/mainwindow.cpp:1854
+#: app/mainwindow.cpp:1855
 #, kde-format
 msgid "Pause Slideshow"
 msgstr "暂停幻灯片放映"
 
-#: app/mainwindow.cpp:1857
+#: app/mainwindow.cpp:1858
 #, kde-format
 msgid "Resume Slideshow"
 msgstr "继续幻灯片放映"
 
-#: app/mainwindow.cpp:1857
+#: app/mainwindow.cpp:1858
 #, kde-format
 msgid "Start Slideshow"
 msgstr "开始幻灯片放映"
 
-#: app/mainwindow.cpp:1870
+#: app/mainwindow.cpp:1871
 #, kde-format
 msgid "Save All Changes"
 msgstr "保存全部更改"
 
-#: app/mainwindow.cpp:1871
+#: app/mainwindow.cpp:1872
 #, kde-format
 msgid "Discard Changes"
 msgstr "丢弃更改"
 
-#: app/mainwindow.cpp:1872
+#: app/mainwindow.cpp:1873
 #, kde-format
 msgid "One image has been modified."
 msgid_plural "%1 images have been modified."
 msgstr[0] "%1 个图像已修改。"
 
-#: app/mainwindow.cpp:1873
+#: app/mainwindow.cpp:1874
 #, kde-format
 msgid "If you quit now, your changes will be lost."
 msgstr "如果现在退出，您的更改将会丢失。"
 
-#: app/mainwindow.cpp:1916
+#: app/mainwindow.cpp:1917
 #, kde-format
 msgid ""
 "This will hide the menu bar completely. You can show it again by typing %1."
 msgstr "这将完全隐藏菜单栏。按 %1 可以重新显示。"
 
-#: app/mainwindow.cpp:1919
+#: app/mainwindow.cpp:1920
 #, kde-format
 msgid "Hide menu bar"
 msgstr "隐藏菜单栏"
 
-#: app/mainwindow.cpp:2140
+#: app/mainwindow.cpp:2141
 #, kde-format
 msgid "You reached the first document, what do you want to do?"
 msgstr "您已切换到第一张图像，接下来应该怎么做？"
 
-#: app/mainwindow.cpp:2141 app/mainwindow.cpp:2155
+#: app/mainwindow.cpp:2142 app/mainwindow.cpp:2156
 #, kde-format
 msgid "Stay There"
 msgstr "停留在此位置"
 
-#: app/mainwindow.cpp:2142
+#: app/mainwindow.cpp:2143
 #, kde-format
 msgid "Go to the Last Document"
 msgstr "切换到最后一张图像"
 
-#: app/mainwindow.cpp:2143 app/mainwindow.cpp:2157
+#: app/mainwindow.cpp:2144 app/mainwindow.cpp:2158
 #, kde-format
 msgid "Go Back to the Document List"
 msgstr "返回到图像列表"
 
-#: app/mainwindow.cpp:2154
+#: app/mainwindow.cpp:2155
 #, kde-format
 msgid "You reached the last document, what do you want to do?"
 msgstr "您已切换到最后一张图像，接下来应该怎么做？"
 
-#: app/mainwindow.cpp:2156
+#: app/mainwindow.cpp:2157
 #, kde-format
 msgid "Go to the First Document"
 msgstr "切换到第一张图像"
@@ -1653,30 +1653,43 @@ msgid ""
 "on your computer."
 msgstr "按标签浏览功能无法使用。请确保本机已经正确安装了 Nepomuk。"
 
-#: app/viewmainpage.cpp:150 app/viewmainpage.cpp:472
+#: app/viewmainpage.cpp:155 app/viewmainpage.cpp:521
 #, kde-format
 msgid "Synchronize"
 msgstr "同步"
 
-#: app/viewmainpage.cpp:176 app/viewmainpage.cpp:363
+#: app/viewmainpage.cpp:181 app/viewmainpage.cpp:411
 #, kde-format
 msgctxt "@action:button"
 msgid "Play Motion Photo"
 msgstr "播放动态照片"
 
-#: app/viewmainpage.cpp:359
+#: app/viewmainpage.cpp:201
+#, fuzzy, kde-format
+#| msgid "Open With"
+msgctxt "@action:button"
+msgid "Open With…"
+msgstr "打开方式"
+
+#: app/viewmainpage.cpp:394
+#, kde-format
+msgctxt "@info"
+msgid "This file contains multiple images. Only the first image is displayed."
+msgstr ""
+
+#: app/viewmainpage.cpp:407
 #, kde-format
 msgctxt "@action:button"
 msgid "Back to Image"
 msgstr "返回图像"
 
-#: app/viewmainpage.cpp:448
+#: app/viewmainpage.cpp:497
 #, kde-format
 msgid "Show Thumbnails"
 msgstr "显示缩略图"
 
 #. i18n: For languages that are read right to left, "right side" refers to the left side in this context.
-#: app/viewmainpage.cpp:451
+#: app/viewmainpage.cpp:500
 #, kde-kuit-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -1692,19 +1705,19 @@ msgstr ""
 "它们。</para><para>此栏可被移动到屏幕右侧并显示多列图像；<link url='%1'>请在"
 "程序设置对话框配置相关选项</link>。</para>"
 
-#: app/viewmainpage.cpp:603
+#: app/viewmainpage.cpp:652
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Background Color Mode"
 msgstr "背景颜色模式"
 
-#: app/viewmainpage.cpp:795
+#: app/viewmainpage.cpp:844
 #, kde-format
 msgctxt "@action:button"
 msgid "Discard Changes and Reload"
 msgstr "丢弃更改并重新加载"
 
-#: app/viewmainpage.cpp:797
+#: app/viewmainpage.cpp:846
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -2202,13 +2215,13 @@ msgctxt "@option:check"
 msgid "Preserve aspect ratio"
 msgstr "保持宽高比"
 
-#: lib/document/document.cpp:301
+#: lib/document/document.cpp:303
 #, kde-format
 msgctxt "@info"
 msgid "Gwenview cannot save this kind of documents."
 msgstr "Gwenview 无法保存这种图像。"
 
-#: lib/document/loadingdocumentimpl.cpp:140
+#: lib/document/loadingdocumentimpl.cpp:141
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -2218,19 +2231,19 @@ msgstr ""
 "Gwenview 无法显示 %1 类型的文档。请安装 kimageformats 软件包以支持更多类型的"
 "媒体文件。"
 
-#: lib/document/loadingdocumentimpl.cpp:405
+#: lib/document/loadingdocumentimpl.cpp:411
 #, kde-format
 msgctxt "@info"
 msgid "Could not open file %1"
 msgstr "无法打开文件 %1"
 
-#: lib/document/loadingdocumentimpl.cpp:496
+#: lib/document/loadingdocumentimpl.cpp:502
 #, kde-format
 msgctxt "@info"
 msgid "Loading meta information failed."
 msgstr "加载元数据失败。"
 
-#: lib/document/loadingdocumentimpl.cpp:522
+#: lib/document/loadingdocumentimpl.cpp:529
 #, kde-format
 msgctxt "@info"
 msgid "Loading image failed."
