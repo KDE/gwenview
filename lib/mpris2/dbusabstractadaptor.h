@@ -27,11 +27,11 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301, USA.
 namespace Gwenview
 {
 /**
- * Extension of QDBusAbstractAdaptor for proper signalling of D-Bus object property changes
+ * Extension of QDBusAbstractAdaptor for proper signaling of D-Bus object property changes
  *
  * QDBusAbstractAdaptor seems to fail on mapping QObject properties
- * to D-Bus object properties when it comes to signalling changes to a property.
- * The NOTIFY entry of Q_PROPERTY is not turned into respective D-Bus signalling of a
+ * to D-Bus object properties when it comes to signaling changes to a property.
+ * The NOTIFY entry of Q_PROPERTY is not turned into respective D-Bus signaling of a
  * property change. So we have to do this explicitly ourselves, instead of using a normal
  * QObject signal and expecting the adaptor to translate it.
  *

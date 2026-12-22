@@ -501,7 +501,7 @@ void ThumbnailView::updateThumbnailSize()
     d->mSmoothThumbnailTimer.stop();
     d->mSmoothThumbnailQueue.clear();
 
-    // Clear adjustedPixes
+    // Clear adjusted pixmaps
     ThumbnailForUrl::iterator it = d->mThumbnailForUrl.begin(), end = d->mThumbnailForUrl.end();
     for (; it != end; ++it) {
         it.value().mAdjustedPix = QPixmap();

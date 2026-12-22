@@ -125,7 +125,7 @@ typedef enum {
 #define DC1394_VIDEO_MODE_FORMAT7_NUM (DC1394_VIDEO_MODE_FORMAT7_MAX - DC1394_VIDEO_MODE_FORMAT7_MIN + 1)
 
 /**
- * Enumeration of colour codings. For details on the data format please read the IIDC specifications.
+ * Enumeration of color codings. For details on the data format please read the IIDC specifications.
  */
 typedef enum {
     DC1394_COLOR_CODING_MONO8 = 352,
@@ -145,7 +145,7 @@ typedef enum {
 #define DC1394_COLOR_CODING_NUM (DC1394_COLOR_CODING_MAX - DC1394_COLOR_CODING_MIN + 1)
 
 /**
- * RAW sensor filters. These elementary tiles tesselate the image plane in RAW modes. RGGB should be interpreted in 2D as
+ * RAW sensor filters. These elementary tiles tessellate the image plane in RAW modes. RGGB should be interpreted in 2D as
  *
  *    RG
  *    GB
