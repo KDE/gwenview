@@ -19,7 +19,7 @@ class ZoomComboBoxPrivate;
  * but only accepts integers as custom input.
  *
  * This class is structured in a way so that changes to the zoom done through
- * user interaction are signalled to the outside. On the other hand changes
+ * user interaction are signaled to the outside. On the other hand changes
  * done to the visual state of this class without user interaction will not
  * lead to emitted zoom changes/signals from this class.
  */

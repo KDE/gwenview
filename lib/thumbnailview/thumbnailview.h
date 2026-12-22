@@ -118,7 +118,7 @@ public:
 Q_SIGNALS:
     /**
      * It seems we can't use the 'activated()' signal for now because it does
-     * not know about KDE single vs doubleclick settings. The indexActivated()
+     * not know about KDE single vs double-click settings. The indexActivated()
      * signal replaces it.
      */
     void indexActivated(const QModelIndex &);

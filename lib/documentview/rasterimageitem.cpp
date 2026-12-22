@@ -119,7 +119,7 @@ void RasterImageItem::paint(QPainter *painter, const QStyleOptionGraphicsItem * 
 
     const QImage::Format outputImageFormat = Cms::transformableFormat(image);
 
-    // We want nearest neighbour at high zoom since that provides the most
+    // We want nearest neighbor at high zoom since that provides the most
     // accurate representation of pixels, but at low zoom or when zooming out it
     // will not look very nice, so use smoothing instead. Switch at an arbitrary
     // threshold of 400% zoom

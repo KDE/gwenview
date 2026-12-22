@@ -233,7 +233,7 @@ VideoViewAdapter::VideoViewAdapter()
     });
 
     d->mWidget = new QGraphicsWidget;
-    d->mWidget->setFlag(QGraphicsItem::ItemIsSelectable); // Needed for doubleclick to work
+    d->mWidget->setFlag(QGraphicsItem::ItemIsSelectable); // Needed for double-click to work
     d->mWidget->setAcceptHoverEvents(GwenviewConfig::autoplayVideos()); // Makes hud visible when autoplay is disabled
     d->mWidget->setSizePolicy(QSizePolicy::Expanding, QSizePolicy::Expanding);
     d->mWidget->setAttribute(Qt::WA_Hover);
