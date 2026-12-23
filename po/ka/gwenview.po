@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: gwenview\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-22 00:59+0000\n"
-"PO-Revision-Date: 2026-11-29 07:38+0100\n"
+"PO-Revision-Date: 2026-12-22 07:06+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -442,7 +442,7 @@ msgstr "ახალ ფანჯარაში გახსნა"
 #: app/fileopscontextmanageritem.cpp:186
 #, kde-format
 msgid "Open With"
-msgstr "გამხსნელი პროგრამა"
+msgstr "გახსნა პროგრამით"
 
 #: app/fileopscontextmanageritem.cpp:194
 #, kde-format
@@ -1684,17 +1684,18 @@ msgid "Play Motion Photo"
 msgstr "მოძრავი ფოტოს დაკვრა"
 
 #: app/viewmainpage.cpp:201
-#, fuzzy, kde-format
-#| msgid "Open With"
+#, kde-format
 msgctxt "@action:button"
 msgid "Open With…"
-msgstr "გამხსნელი პროგრამა"
+msgstr "გახსნა პროგრამით…"
 
 #: app/viewmainpage.cpp:394
 #, kde-format
 msgctxt "@info"
 msgid "This file contains multiple images. Only the first image is displayed."
 msgstr ""
+"ეს ფაილი ერთზე მეტ გამოსახულებას შეიცავს. ნაჩვენებია, მხოლოდ, პირველი "
+"გამოსახულება."
 
 #: app/viewmainpage.cpp:407
 #, kde-format

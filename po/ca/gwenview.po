@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: gwenview\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-22 00:59+0000\n"
-"PO-Revision-Date: 2026-11-28 09:12+0100\n"
+"PO-Revision-Date: 2026-12-22 09:11+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -1697,17 +1697,17 @@ msgid "Play Motion Photo"
 msgstr "Reprodueix una foto amb moviment"
 
 #: app/viewmainpage.cpp:201
-#, fuzzy, kde-format
-#| msgid "Open With"
+#, kde-format
 msgctxt "@action:button"
 msgid "Open With…"
-msgstr "Obre amb"
+msgstr "Obre amb…"
 
 #: app/viewmainpage.cpp:394
 #, kde-format
 msgctxt "@info"
 msgid "This file contains multiple images. Only the first image is displayed."
 msgstr ""
+"Aquest fitxer conté diverses imatges. Només es mostra la primera imatge."
 
 #: app/viewmainpage.cpp:407
 #, kde-format

@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: gwenview\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-22 00:59+0000\n"
-"PO-Revision-Date: 2026-11-28 12:50+0200\n"
+"PO-Revision-Date: 2026-12-22 08:52+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -1720,17 +1720,18 @@ msgid "Play Motion Photo"
 msgstr "Відтворити рухому фотографію"
 
 #: app/viewmainpage.cpp:201
-#, fuzzy, kde-format
-#| msgid "Open With"
+#, kde-format
 msgctxt "@action:button"
 msgid "Open With…"
-msgstr "Відкрити за допомогою"
+msgstr "Відкрити за допомогою…"
 
 #: app/viewmainpage.cpp:394
 #, kde-format
 msgctxt "@info"
 msgid "This file contains multiple images. Only the first image is displayed."
 msgstr ""
+"У цьому файлі містяться дані декількох зображень. Буде показано лише перше "
+"зображення."
 
 #: app/viewmainpage.cpp:407
 #, kde-format

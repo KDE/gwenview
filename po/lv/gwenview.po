@@ -8,13 +8,14 @@
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # Einars Sprugis <einars8@gmail.com>, 2011, 2012.
 # SPDX-FileCopyrightText: 2024-2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: gwenview\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-22 00:59+0000\n"
-"PO-Revision-Date: 2026-11-11 12:44+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:40+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -48,9 +49,9 @@ msgid ""
 "storing thumbnails on disk and will prefer embedded thumbnails of lower "
 "quality that are faster to load, if available."
 msgstr ""
-"Ieslēdziet šo iespēju, ja jums ir maz vietas uz diska. Šis režīms novērsīs "
-"sīktēlu saglabāšanu diskā un, kad iespējams, priekšroku dos ātrāk "
-"ielādējamiem zemākas kvalitātes iegultiem sīktēliem."
+"Ieslēdziet šo opciju, ja diskā nav daudz vietas. Tā sīktēli netiks glabāti "
+"diskā, un, ja iespējams, priekšroka tiks dota ātrāk ielādējamiem zemākas "
+"kvalitātes iegultiem sīktēliem."
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: app/advancedconfigpage.ui:82
@@ -65,7 +66,7 @@ msgid ""
 "Squash colors that don't fit within the active color profile's color gamut, "
 "leaving other colors untouched"
 msgstr ""
-"Saspiest krāsas, kas neietilpst aktīvajā krāsu profila krāsu gammā, pārējās "
+"Saspiest krāsas, kas neietilpst aktīvā krāsu profila krāsu gammā, pārējās "
 "krāsas atstājot bez izmaiņām"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
@@ -95,8 +96,8 @@ msgid ""
 "Scale all colors equally to fit them within the active color profile's color "
 "gamut"
 msgstr ""
-"Mērogot visas krāsas vienādi, lai tās ietilpinātu aktīvajā krāsu profila "
-"krāsu gammā."
+"Mērogot visas krāsas vienādi, lai tās ietilptu aktīvā krāsu profila krāsu "
+"gammā"
 
 #. i18n: ectx: property (text), widget (QLabel, colorRenderingLabel)
 #: app/advancedconfigpage.ui:182
@@ -126,9 +127,9 @@ msgid ""
 "or are known to provide an incorrect color profile."
 msgstr ""
 "Kad krāsu pārvaldība ir izslēgta, „Gwenview“ attēlus konvertē uz sRGB krāsu "
-"telpu, bet ne uz to krāsu telpu, ko programma konstatē displejam. Tas ir "
-"noderīgi tikai displejiem, kas ir kalibrēti sRGB krāsu telpai vai ir zināms, "
-"ka sniedz nepareizu krāsu profilu."
+"telpu, nevis uz to krāsu telpu, ko konstatē displejam. Tas ir piemēroti "
+"tikai displejiem, kas ir kalibrēti sRGB krāsu telpai vai par kuriem zināms, "
+"ka tie sniedz nepareizu krāsu profilu."
 
 #. i18n: ectx: property (text), widget (QLabel, colorProfileLabel)
 #: app/advancedconfigpage.ui:275
@@ -140,7 +141,7 @@ msgstr "Krāsu pārvaldība:"
 #, kde-format
 msgctxt "@action:inmenu a spacer that aligns toolbar buttons with the sidebar"
 msgid "Sidebar Alignment Spacer"
-msgstr "Sānu joslas novietojuma atstarpe"
+msgstr "Sānu joslas līdzināšanas starplikums"
 
 #: app/browsemainpage.cpp:151 app/mainwindow.cpp:375 app/viewmainpage.cpp:494
 #: lib/documentview/documentviewcontroller.cpp:56
@@ -258,7 +259,7 @@ msgctxt ""
 "@info:status %1 number of selected documents, %2 total number of documents, "
 "%3 total filesize of selected documents"
 msgid "Selected %1 of %2 (%3)"
-msgstr "Izvēlēts %1 no %2 (%3)"
+msgstr "Atlasīts %1 no %2 (%3)"
 
 #: app/browsemainpage.cpp:266
 #, kde-format
@@ -293,17 +294,17 @@ msgstr "Pievienot filtru"
 #: app/configdialog.cpp:69
 #, kde-format
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: app/configdialog.cpp:122
 #, kde-format
 msgid "Image View"
-msgstr "Attēlu parādīšana"
+msgstr "Attēla skats"
 
 #: app/configdialog.cpp:133
 #, kde-format
 msgid "Advanced"
-msgstr "Paplašināti"
+msgstr "Papildu"
 
 #: app/fileoperations.cpp:62
 #, kde-format
@@ -381,7 +382,7 @@ msgstr "Kopēt šeit"
 #: app/fileoperations.cpp:197
 #, kde-format
 msgid "Link Here"
-msgstr "Saitēt šeit"
+msgstr "Izveidot saiti šeit"
 
 #: app/fileoperations.cpp:199
 #, kde-format
@@ -391,7 +392,7 @@ msgstr "Atcelt"
 #: app/fileopscontextmanageritem.cpp:123
 #, kde-format
 msgid "File Operations"
-msgstr "Datnes darbības"
+msgstr "Datņu darbības"
 
 #: app/fileopscontextmanageritem.cpp:134
 #: app/semanticinfocontextmanageritem.cpp:203
@@ -428,7 +429,7 @@ msgstr "Pārdēvēt..."
 #, kde-format
 msgctxt "Verb"
 msgid "Trash"
-msgstr "Izmest"
+msgstr "Pārvietot uz atkritni"
 
 #: app/fileopscontextmanageritem.cpp:168
 #, kde-format
@@ -464,7 +465,7 @@ msgstr "Atvērt saturošo mapi"
 #: app/fileopscontextmanageritem.cpp:384
 #, kde-format
 msgid "Other Application..."
-msgstr "Citu lietotni..."
+msgstr "Cita lietotne..."
 
 #: app/filtercontroller.cpp:59
 #, kde-format
@@ -593,7 +594,7 @@ msgstr "Intervāls:"
 #: app/fullscreenconfigwidget.ui:75
 #, kde-format
 msgid "Loop"
-msgstr "Beigās sākt no jauna"
+msgstr "Atkārtot"
 
 #. i18n: ectx: property (text), widget (QCheckBox, mSlideShowRandomCheckBox)
 #: app/fullscreenconfigwidget.ui:82
@@ -780,7 +781,7 @@ msgstr "Parādīt tikai atlases pogu"
 #, kde-format
 msgctxt "A number of thumbnail actions to show"
 msgid "None"
-msgstr "Nekādas"
+msgstr "Nav"
 
 #: app/gvcore.cpp:83
 #, kde-format
@@ -890,12 +891,12 @@ msgstr "Pagriezt attēlu pa labi"
 #: app/imageopscontextmanageritem.cpp:105
 #, kde-format
 msgid "Mirror"
-msgstr "Parādīt spoguļskatā"
+msgstr "Spoguļot"
 
 #: app/imageopscontextmanageritem.cpp:109
 #, kde-format
 msgid "Flip"
-msgstr "Apmest"
+msgstr "Apgriezt otrādi"
 
 #: app/imageopscontextmanageritem.cpp:113 lib/resize/resizeimagedialog.cpp:71
 #, kde-format
@@ -906,7 +907,7 @@ msgstr "Mainīt izmēru"
 #: lib/crop/cropwidget.cpp:262
 #, kde-format
 msgid "Crop"
-msgstr "Apcirst"
+msgstr "Apgriezt"
 
 #: app/imageopscontextmanageritem.cpp:123
 #, kde-format
@@ -919,7 +920,7 @@ msgstr "Koriģēt krāsas"
 #: lib/redeyereduction/redeyereductiontool.cpp:48
 #, kde-format
 msgid "Reduce Red Eye"
-msgstr "Novērst sarkanas acis"
+msgstr "Samazināt sarkano acu efektu"
 
 #: app/imageopscontextmanageritem.cpp:133 lib/annotate/annotateoperation.cpp:51
 #, kde-format
@@ -999,7 +1000,7 @@ msgstr "Tālummaiņa"
 #: app/imageviewconfigpage.ui:256
 #, kde-format
 msgid "Zoom mode:"
-msgstr "Tālummaiņas režīms"
+msgstr "Tālummaiņas režīms:"
 
 #. i18n: ectx: property (text), widget (QRadioButton, autofitZoomModeRadioButton)
 #: app/imageviewconfigpage.ui:271
@@ -1042,7 +1043,7 @@ msgstr "OpenGL"
 #: app/imageviewconfigpage.ui:442
 #, kde-format
 msgid "Software"
-msgstr "Programmatūras"
+msgstr "Programmatūra"
 
 #. i18n: ectx: property (text), widget (QRadioButton, noAnimationRadioButton)
 #: app/imageviewconfigpage.ui:466
@@ -1104,24 +1105,24 @@ msgstr "Attēla informācija"
 msgctxt "@label"
 msgid "%1 file selected"
 msgid_plural "%1 files selected"
-msgstr[0] "Izvēlēta %1 datne"
-msgstr[1] "Izvēlētas %1 datnes"
-msgstr[2] "Izvēlētas %1 datnes"
+msgstr[0] "Atlasīta %1 datne"
+msgstr[1] "Atlasītas %1 datnes"
+msgstr[2] "Atlasīts %1 datņu"
 
 #: app/infocontextmanageritem.cpp:332
 #, kde-format
 msgctxt "@label"
 msgid "%1 folder selected"
 msgid_plural "%1 folders selected"
-msgstr[0] "Izvēlēta %1 mape"
-msgstr[1] "Izvēlētas %1 mapes"
-msgstr[2] "Izvēlētas %1 mapes"
+msgstr[0] "Atlasīta %1 mape"
+msgstr[1] "Atlasītas %1 mapes"
+msgstr[2] "Atlasīts %1 mapju"
 
 #: app/infocontextmanageritem.cpp:335
 #, kde-format
 msgctxt "@label. The two parameters are strings like '2 folders' and '1 file'."
 msgid "%1 and %2 selected"
-msgstr "Izvēlēts: %1 un %2"
+msgstr "Atlasīts: %1 un %2"
 
 #: app/infocontextmanageritem.cpp:336
 #, kde-format
@@ -1147,7 +1148,7 @@ msgstr "Gwenview"
 #: app/main.cpp:213
 #, kde-format
 msgid "An Image Viewer"
-msgstr "Attēlu pārlūks"
+msgstr "Attēlu skatītājs"
 
 #: app/main.cpp:223
 #, kde-format
@@ -1173,7 +1174,7 @@ msgstr "Sākuma datne vai mapes"
 #, kde-format
 msgctxt "@action Open Recent menu"
 msgid "Clear List"
-msgstr "Attīrīt sarakstu"
+msgstr "Notīrīt sarakstu"
 
 #: app/mainwindow.cpp:392
 #, kde-format
@@ -1185,7 +1186,7 @@ msgstr "Pārlādēt"
 #, kde-format
 msgctxt "@action:inmenu Navigation Bar"
 msgid "Replace Location"
-msgstr "Nomainīt vietu"
+msgstr "Aizstāt atrašanās vietu"
 
 #: app/mainwindow.cpp:402
 #, kde-format
@@ -1209,7 +1210,7 @@ msgstr "Skats"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "View selected images"
-msgstr "Skatīt izvēlētos attēlus"
+msgstr "Skatīt atlasītos attēlus"
 
 #: app/mainwindow.cpp:430
 #, kde-format
@@ -1287,13 +1288,13 @@ msgstr "Atvērt sākuma lapu"
 #, kde-format
 msgctxt "@action"
 msgid "Sidebar"
-msgstr "Sānjosla"
+msgstr "Sānu josla"
 
 #: app/mainwindow.cpp:487
 #, kde-format
 msgctxt "@action opens crop, rename, etc."
 msgid "Show Editing Tools"
-msgstr "Parādīt rediģēšanas rīku"
+msgstr "Rādīt rediģēšanas rīkus"
 
 #: app/mainwindow.cpp:522
 #, kde-format
@@ -1304,14 +1305,15 @@ msgstr "Kopīgot"
 #: app/mainwindow.cpp:531
 #, kde-format
 msgid "Error while sharing: %1"
-msgstr "Kļūda kopīgojot: %1"
+msgstr "Kļūda, kopīgojot: %1"
 
 #: app/mainwindow.cpp:538
 #, kde-format
 msgid ""
 "The shared image link (<a href=\"%1\">%1</a>) has been copied to the "
 "clipboard."
-msgstr "Saite uz attēlu (<a href=\"%1\">%1</a>) ir nokopēta starpliktuvē"
+msgstr ""
+"Kopīgotā attēla saite (<a href=\"%1\">%1</a>) ir nokopēta starpliktuvē."
 
 #: app/mainwindow.cpp:588
 #, kde-format
@@ -1353,19 +1355,19 @@ msgstr "Darbības"
 #: app/mainwindow.cpp:958
 #, kde-format
 msgid "Viewing media"
-msgstr "Skatīšanās vide"
+msgstr "Multivides skatīšana"
 
 #: app/mainwindow.cpp:1444
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Hide sidebar"
-msgstr "Slēpt sānjoslu"
+msgstr "Slēpt sānu joslu"
 
 #: app/mainwindow.cpp:1444
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show sidebar"
-msgstr "Rādīt sānjoslu"
+msgstr "Rādīt sānu joslu"
 
 #: app/mainwindow.cpp:1794
 #, kde-format
@@ -1402,20 +1404,21 @@ msgstr "Izmest izmaiņas"
 #, kde-format
 msgid "One image has been modified."
 msgid_plural "%1 images have been modified."
-msgstr[0] "Izmainīts %1 attēls."
-msgstr[1] "Izmainīti %1 attēli."
-msgstr[2] "Izmainīti %1 attēli."
+msgstr[0] "Mainīts %1 attēls."
+msgstr[1] "Mainīti %1 attēli."
+msgstr[2] "Mainīts %1 attēlu."
 
 #: app/mainwindow.cpp:1874
 #, kde-format
 msgid "If you quit now, your changes will be lost."
-msgstr "Ja tagad aizvērsiet, pazaudēsiet veiktās izmaiņas."
+msgstr "Ja tagad iziesiet, jūsu izmaiņas tiks zaudētas."
 
 #: app/mainwindow.cpp:1917
 #, kde-format
 msgid ""
 "This will hide the menu bar completely. You can show it again by typing %1."
-msgstr "Izvēlne tiks pilnībā paslēpta. Lai to atkal redzētu, spiediet %1."
+msgstr ""
+"Izvēļņu josla tiks pilnībā paslēpta. Lai to atkal parādītu, nospiediet %1."
 
 #: app/mainwindow.cpp:1920
 #, kde-format
@@ -1425,7 +1428,7 @@ msgstr "Paslēpt izvēļņu joslu"
 #: app/mainwindow.cpp:2141
 #, kde-format
 msgid "You reached the first document, what do you want to do?"
-msgstr "Sasniedzāt pirmo dokumentu, ko vēlaties darīt?"
+msgstr "Sasniegts pirmais dokuments. Ko vēlaties darīt?"
 
 #: app/mainwindow.cpp:2142 app/mainwindow.cpp:2156
 #, kde-format
@@ -1445,7 +1448,7 @@ msgstr "Atgriezties dokumentu sarakstā"
 #: app/mainwindow.cpp:2155
 #, kde-format
 msgid "You reached the last document, what do you want to do?"
-msgstr "Sasniedzāt pēdējo dokumentu, ko vēlaties darīt?"
+msgstr "Sasniegts pēdējais dokuments. Ko vēlaties darīt?"
 
 #: app/mainwindow.cpp:2157
 #, kde-format
@@ -1528,7 +1531,7 @@ msgid "One image modified"
 msgid_plural "%1 images modified"
 msgstr[0] "Mainīts %1 attēls"
 msgstr[1] "Mainīti %1 attēli"
-msgstr[2] "Mainīti %1 attēli"
+msgstr[2] "Mainīts %1 attēlu"
 
 #: app/savebar.cpp:109
 #, kde-format
@@ -1549,7 +1552,7 @@ msgstr "Saglabāt visus"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Save all modified images"
-msgstr "Saglabāt mainītos attēlus"
+msgstr "Saglabāt visus mainītos attēlus"
 
 #: app/semanticinfocontextmanageritem.cpp:186
 #, kde-format
@@ -1614,7 +1617,7 @@ msgstr "Sākt slīdrādi"
 #, kde-format
 msgctxt "@action:inmenu Start a slideshow Dolphin context menu"
 msgid "Start a Slideshow with selected images"
-msgstr "Sākt slīdrādi ar izvēlētajiem attēliem"
+msgstr "Sākt slīdrādi ar atlasītajiem attēliem"
 
 #: app/startmainpage.cpp:290
 #, kde-format
@@ -1689,8 +1692,8 @@ msgid ""
 "Browsing by tags is not available. Make sure Nepomuk is properly installed "
 "on your computer."
 msgstr ""
-"Pārlūkošana pēc birkām nav pieejama. Pārbaudiet vai „Nepomuk“ datorā ir "
-"instalēts korekti."
+"Pārlūkošana pēc birkām nav pieejama. Pārbaudiet, vai „Nepomuk“ datorā ir "
+"instalēts pareizi."
 
 #: app/viewmainpage.cpp:155 app/viewmainpage.cpp:521
 #, kde-format
@@ -1701,7 +1704,7 @@ msgstr "Sinhronizēt"
 #, kde-format
 msgctxt "@action:button"
 msgid "Play Motion Photo"
-msgstr ""
+msgstr "Atskaņot kustīgo fotoattēlu"
 
 #: app/viewmainpage.cpp:201
 #, fuzzy, kde-format
@@ -1717,12 +1720,10 @@ msgid "This file contains multiple images. Only the first image is displayed."
 msgstr ""
 
 #: app/viewmainpage.cpp:407
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Save Image"
+#, kde-format
 msgctxt "@action:button"
 msgid "Back to Image"
-msgstr "Saglabāt attēlu"
+msgstr "Atpakaļ pie attēla"
 
 #: app/viewmainpage.cpp:497
 #, kde-format
@@ -1741,18 +1742,18 @@ msgid ""
 "and contain multiple rows of images; <link url='%1'>configure these options "
 "in the settings</link>.</para>"
 msgstr ""
-"<para>Ieslēdz vai izslēdz nelielu joslu, kurā redzami pārējie attēli šajā "
-"mapē. Kāda no tām atlasīšana maina pašreiz apskatāmo attēlu.</"
-"para><para>Atlasiet vienlaicīgi vairākus attēlus, lai apskatītu tos vienu "
-"otram blakus.</para><para>Parasti šo joslu ir iespējams pārvietot uz ekrāna "
-"labo pusi un tā var saturēt vairākas attēlu rindas, bet <link url='%1'>šo "
-"uzvedību varat konfigurēt iestatījumos</link>.</para>"
+"<para>Ieslēdz vai izslēdz nelielu joslu, kurā redzami visi pārējie šīs mapes "
+"attēli. Atlasot kādu no tiem, mainās pašlaik skatāmais attēls.</"
+"para><para>Lai skatītu vairākus attēlus blakus, atlasiet tos vienlaikus.</"
+"para><para>Joslu var arī pārvietot uz ekrāna labo malu, un tajā var būt "
+"vairākas attēlu rindas; <link url='%1'>šīs opcijas var konfigurēt "
+"iestatījumos</link>.</para>"
 
 #: app/viewmainpage.cpp:652
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Background Color Mode"
-msgstr "Fona krāsas režīms:"
+msgstr "Fona krāsas režīms"
 
 #: app/viewmainpage.cpp:844
 #, kde-format
@@ -1766,17 +1767,17 @@ msgctxt "@info"
 msgid ""
 "This image has been modified. Reloading it will discard all your changes."
 msgstr ""
-"Šis attēls ir mainīts. Tā pārlādēšana atcels visas nesaglabātās izmaiņas."
+"Šis attēls ir mainīts. Pārlādējot to, visas jūsu izmaiņas tiks atmestas."
 
 #: importer/dialogpage.cpp:52
 #, kde-format
 msgid "Show failed files..."
-msgstr "Parādīt kļūdainās datnes..."
+msgstr "Rādīt neizdevušās datnes..."
 
 #: importer/dialogpage.cpp:57
 #, kde-format
 msgid "Show failed subfolders..."
-msgstr "Parādīt kļūdainās apakšmapes..."
+msgstr "Rādīt neizdevušās apakšmapes..."
 
 #: importer/dialogpage.cpp:71
 #, kde-format
@@ -1790,9 +1791,9 @@ msgstr[2] "Neizdevās importēt %1 dokumentu."
 #, kde-format
 msgid "Failed to create %1 destination subfolder."
 msgid_plural "Failed to create %1 destination subfolders."
-msgstr[0] "Neizdevās izveidot %1 mērķa apakšmapi."
-msgstr[1] "Neizdevās izveidot %1 mērķa apakšmapes."
-msgstr[2] "Neizdevās izveidot %1 mērķa apakšmapju."
+msgstr[0] "Neizdevās izveidot %1 galamērķa apakšmapi."
+msgstr[1] "Neizdevās izveidot %1 galamērķa apakšmapes."
+msgstr[2] "Neizdevās izveidot %1 galamērķa apakšmapju."
 
 #: importer/dialogpage.cpp:89
 #, kde-format
@@ -1838,16 +1839,16 @@ msgstr "Oriģinālais datnes nosaukums, mazie burti"
 #, kde-format
 msgid "One document has been imported."
 msgid_plural "%1 documents have been imported."
-msgstr[0] "Importēts %1 dokumenti."
+msgstr[0] "Importēts %1 dokuments."
 msgstr[1] "Importēti %1 dokumenti."
-msgstr[2] "Importēti %1 dokumenti."
+msgstr[2] "Importēts %1 dokumentu."
 
 #: importer/importdialog.cpp:95
 #, kde-format
 msgid "One document has been skipped because it had already been imported."
 msgid_plural ""
 "%1 documents have been skipped because they had already been imported."
-msgstr[0] "%1 dokuments ir izlaists, jo tas jau iepriekš ir importēts."
+msgstr[0] "%1 dokuments ir izlaists, jo tas jau iepriekš bija importēts."
 msgstr[1] "%1 dokumenti ir izlaisti, jo tie jau iepriekš bija importēti."
 msgstr[2] "%1 dokumentu ir izlaists, jo tie jau iepriekš bija importēti."
 
@@ -1860,13 +1861,13 @@ msgid_plural ""
 "%1 of them have been renamed because other documents with the same name had "
 "already been imported."
 msgstr[0] ""
-"%1 no tiem ir pārdēvēts, jo cits dokuments ar to pašu nosaukumu jau ir "
+"%1 no tiem ir pārdēvēts, jo cits dokuments ar to pašu nosaukumu jau bija "
 "importēts."
 msgstr[1] ""
-"%1 no tiem ir pārdēvēti, jo citi dokumenti ar to pašu nosaukumu jau ir "
+"%1 no tiem ir pārdēvēti, jo citi dokumenti ar to pašu nosaukumu jau bija "
 "importēti."
 msgstr[2] ""
-"%1 no tiem ir pārdēvēts, jo citi dokumenti ar to pašu nosaukumu jau ir "
+"%1 no tiem ir pārdēvēts, jo citi dokumenti ar to pašu nosaukumu jau bija "
 "importēti."
 
 #: importer/importdialog.cpp:111
@@ -1890,9 +1891,9 @@ msgstr[2] "Vai dzēst %1 izlaisto dokumentu no ierīces?"
 msgctxt "Singular sentence is actually never used."
 msgid "Delete the imported or skipped document from the device?"
 msgid_plural "Delete the %1 imported and skipped documents from the device?"
-msgstr[0] "Dzēst %1 importēto vai izlaisto dokumentu no ierīces?"
-msgstr[1] "Dzēst %1 importētos vai izlaistos dokumentu no ierīces?"
-msgstr[2] "Dzēst %1 importēto vai izlaisto dokumentu no ierīces?"
+msgstr[0] "Vai dzēst %1 importēto vai izlaisto dokumentu no ierīces?"
+msgstr[1] "Vai dzēst %1 importētos un izlaistos dokumentus no ierīces?"
+msgstr[2] "Vai dzēst %1 importēto un izlaisto dokumentu no ierīces?"
 
 #: importer/importdialog.cpp:123
 #, kde-format
@@ -1956,12 +1957,12 @@ msgstr "Iziet"
 #: importer/importer.cpp:78
 #, kde-format
 msgid "Could not create destination folder."
-msgstr "Neizdevās izveidot mērķa mapi."
+msgstr "Neizdevās izveidot galamērķa mapi."
 
 #: importer/importer.cpp:93 importer/importer.cpp:99
 #, kde-format
 msgid "Could not create temporary upload folder."
-msgstr "Neizdevās izveidot pagaidu augšupielādes mapi:"
+msgstr "Neizdevās izveidot pagaidu augšupielādes mapi."
 
 #: importer/importerconfigdialog.cpp:52
 #, kde-format
@@ -1992,7 +1993,8 @@ msgstr "Priekšskatījums:"
 #, kde-format
 msgid "<i>Type text or click the items below to customize the format</i>"
 msgstr ""
-"<i>Rakstiet tekstu vai nospiediet uz vienībām, lai pielāgotu formātu</i>"
+"<i>Ierakstiet tekstu vai noklikšķiniet uz zemāk esošajiem vienumiem, lai "
+"pielāgotu formātu</i>"
 
 #: importer/main.cpp:42
 #, kde-format
@@ -2008,7 +2010,9 @@ msgstr "Fotogrāfiju importētājs"
 #, kde-format
 msgid ""
 "The device UDI, used to retrieve information about the device (name, icon...)"
-msgstr "Ierīces UDI informācijas iegūšanai par ierīci (nosaukums, ikona...)"
+msgstr ""
+"Ierīces UDI, ko izmanto informācijas par ierīci (nosaukums, ikona...) "
+"iegūšanai"
 
 #: importer/main.cpp:53
 #, kde-format
@@ -2028,7 +2032,7 @@ msgstr "Trūkst nepieciešamā avota mapes argumenta."
 #: importer/main.cpp:63
 #, kde-format
 msgid "Too many arguments."
-msgstr "Par daudz argumentu."
+msgstr "Pārāk daudz argumentu."
 
 #: importer/main.cpp:69
 #, kde-format
@@ -2045,7 +2049,7 @@ msgstr "Importē dokumentus..."
 #, kde-format
 msgctxt "@info above install button when Kamera is not installed"
 msgid "Support for your camera is not installed."
-msgstr "Atbalsts jūsu kamerai nav instalēts."
+msgstr "Jūsu kameras atbalsts nav instalēts."
 
 #: importer/thumbnailpage.cpp:232
 #, kde-format
@@ -2065,21 +2069,19 @@ msgctxt "@info:usagetip above install button"
 msgid ""
 "After finishing the installation process, restart this Importer to continue."
 msgstr ""
-"Pēc instalācijas procesa beigām, lai turpinātu, pārstartējiet šo importētāju."
+"Lai turpinātu, pēc instalēšanas pabeigšanas pārstartējiet šo importētāju."
 
 #: importer/thumbnailpage.cpp:253
 #, kde-format
 msgctxt "@info:tooltip for a button, %1 protocol name"
 msgid "Launch Discover to install the protocol support library for \"%1\""
-msgstr ""
-"Palaidiet „Discover“ programmu, lai instalētu atbalsta bibliotēku „%1“ "
-"protokolam"
+msgstr "Palaist „Discover“, lai instalētu „%1“ protokola atbalsta bibliotēku"
 
 #: importer/thumbnailpage.cpp:255
 #, kde-format
 msgctxt "@action:button"
 msgid "Install Support for this Camera…"
-msgstr "Instalēt atbalstu šai kamerai..."
+msgstr "Instalēt šīs kameras atbalstu…"
 
 #: importer/thumbnailpage.cpp:256
 #, kde-format
@@ -2089,15 +2091,15 @@ msgid ""
 "to launch Discover to install Kamera to enable protocol support for "
 "\"camera:/\" on your system."
 msgstr ""
-"Sistēmā ir jābūt instalētai „Kamera“ programmai, lai nolasītu no šīs "
-"kameras. Spiediet te, lai palaistu „Discover“ un instalētu „Kamera“, kas "
-"sistēmai nodrošinās atbalstu „camera:/“ protokolam."
+"Lai nolasītu no kameras, sistēmā ir jābūt instalētai „Kamera“. Noklikšķiniet "
+"šeit, lai palaistu „Discover“ un instalētu „Kamera“, kas sistēmā nodrošinās "
+"„camera:/“ protokola atbalstu."
 
 #: importer/thumbnailpage.cpp:259
 #, kde-format
 msgctxt "@action:button %1 protocol name"
 msgid "Install Protocol Support for \"%1\"…"
-msgstr "Instalējiet protokola atbalstu priekš „%1“..."
+msgstr "Instalēt „%1“ protokola atbalstu…"
 
 #: importer/thumbnailpage.cpp:260
 #, kde-format
@@ -2106,14 +2108,14 @@ msgid ""
 "Click here to launch Discover to install the missing protocol support "
 "library to enable the protocol support for \"%1:/\" on your system."
 msgstr ""
-"Spiediet te, lai palaistu „Discover“ un ieinstalētu trūkstošo protokola "
+"Noklikšķiniet šeit, lai palaistu „Discover“ un instalētu trūkstošo protokola "
 "atbalsta bibliotēku, kas sistēmā nodrošinās „%1:/“ protokola atbalstu."
 
 #: importer/thumbnailpage.cpp:264
 #, kde-format
 msgctxt "@action:button %1 protocol name"
 msgid "Search the Web for How to Install Protocol Support for \"%1\"…"
-msgstr "Meklējiet tīmeklī, kā ieinstalēt „%1“ protokola atbalstu..."
+msgstr "Meklēt tīmeklī, kā instalēt „%1“ protokola atbalstu…"
 
 #: importer/thumbnailpage.cpp:280
 #, kde-format
@@ -2121,7 +2123,7 @@ msgctxt ""
 "@info this text will be used as a search term in an online search engine, %1 "
 "protocol name"
 msgid "How to install protocol support for \"%1\" on Linux"
-msgstr "Kā „Linux“ operētājsistēmā ieinstalēt „%1“ protokola atbalstu."
+msgstr "Kā Linux sistēmā instalēt „%1“ protokola atbalstu"
 
 #: importer/thumbnailpage.cpp:281
 #, kde-format
@@ -2134,7 +2136,7 @@ msgstr "https://duckduckgo.com/?q=%1"
 #: importer/thumbnailpage.cpp:322
 #, kde-format
 msgid "Import Selected"
-msgstr "Importēt izvēlēto"
+msgstr "Importēt atlasītos"
 
 #: importer/thumbnailpage.cpp:325
 #, kde-format
@@ -2148,9 +2150,9 @@ msgid ""
 "Opening Discover failed.<nl/>Please check if Discover is installed on your "
 "system, or use your system's package manager to install \"Kamera\" package."
 msgstr ""
-"Neizdevās atvērt „Discover“.<nl/>Pārbaudiet, vai ierīcē ir instalēts "
-"„Discover“ vai izmantojiet sistēmas pakotņu pārvaldnieku un instalējiet "
-"„Kamera“ pakotni."
+"Neizdevās atvērt „Discover“.<nl/>Pārbaudiet, vai sistēmā ir instalēts "
+"„Discover“, vai arī ar sistēmas pakotņu pārvaldnieku instalējiet pakotni "
+"„Kamera“."
 
 #: importer/thumbnailpage.cpp:491
 #, kde-kuit-format
@@ -2160,15 +2162,15 @@ msgid ""
 "system, or use your system's package manager to install the protocol support "
 "library for \"%1\"."
 msgstr ""
-"Neizdevās atvērt „Discover“.<nl/>Pārbaudiet, vai ierīcē ir instalēts "
-"„Discover“ vai izmantojiet sistēmas pakotņu pārvaldnieku un instalējiet „%1“ "
+"Neizdevās atvērt „Discover“.<nl/>Pārbaudiet, vai sistēmā ir instalēts "
+"„Discover“, vai arī ar sistēmas pakotņu pārvaldnieku instalējiet „%1“ "
 "protokola atbalsta bibliotēku."
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: importer/thumbnailpage.ui:173
 #, kde-format
 msgid "Select the documents to import"
-msgstr "Izvēlieties importējamos dokumentus"
+msgstr "Atlasiet importējamos dokumentus"
 
 #. i18n: ectx: property (text), widget (QPushButton, mConfigureButton)
 #: importer/thumbnailpage.ui:185
@@ -2180,13 +2182,13 @@ msgstr "Iestatījumi..."
 #: importer/thumbnailpage.ui:201
 #, kde-format
 msgid "Enter the import destination"
-msgstr "Norādiet importa mērķi"
+msgstr "Norādiet importēšanas galamērķi"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: importer/thumbnailpage.ui:220
 #, kde-format
 msgid "Listing content of:"
-msgstr "Parāda saturu no:"
+msgstr "Uzskaita saturu:"
 
 #: lib/about.cpp:38
 #, kde-format
@@ -2211,7 +2213,7 @@ msgstr "Koriģēt krāsas"
 #: lib/bcg/bcgwidget.cpp:51
 #, kde-format
 msgid "Brightness:"
-msgstr "Gaišums:"
+msgstr "Spilgtums:"
 
 #: lib/bcg/bcgwidget.cpp:52
 #, kde-format
@@ -2251,7 +2253,7 @@ msgstr "ISO (A4, A3...)"
 #: lib/crop/cropwidget.cpp:205 lib/crop/cropwidget.cpp:212
 #, kde-format
 msgid "US Letter"
-msgstr "ASV vēstule"
+msgstr "US Letter"
 
 #: lib/crop/cropwidget.cpp:206
 #, kde-format
@@ -2262,7 +2264,7 @@ msgstr "Portrets"
 #, kde-format
 msgctxt "@option:check"
 msgid "Advanced settings"
-msgstr "Paplašinātie iestatījumi"
+msgstr "Papildu iestatījumi"
 
 #: lib/crop/cropwidget.cpp:299
 #, kde-format
@@ -2307,8 +2309,8 @@ msgid ""
 "Gwenview cannot display documents of type %1. Install the kimageformats "
 "package to gain support for a wider range of media types."
 msgstr ""
-"„Gwenview“ nespēj parādīt „%1“ tipa dokumentus. Lai iegūtu plašāku "
-"multivides datņu formātu atbalstu, ieinstalējiet „kimageformats“ pakotni."
+"„Gwenview“ nevar parādīt „%1“ tipa dokumentus. Lai iegūtu plašāka multivides "
+"tipu klāsta atbalstu, instalējiet pakotni „kimageformats“."
 
 #: lib/document/loadingdocumentimpl.cpp:411
 #, kde-format
@@ -2340,8 +2342,8 @@ msgid ""
 "Could not open file for writing, check that you have the necessary rights in "
 "<filename>%1</filename>."
 msgstr ""
-"Neizdevās atvērt datni rakstīšanai, pārbaudiet vai jums ir nepieciešamās "
-"tiesības datnei <filename>%1</filename>."
+"Neizdevās atvērt datni rakstīšanai. Pārbaudiet, vai jums ir nepieciešamās "
+"tiesības mapē <filename>%1</filename>."
 
 #: lib/document/savejob.cpp:133
 #, kde-kuit-format
@@ -2350,20 +2352,20 @@ msgid ""
 "Could not overwrite file, check that you have the necessary rights to write "
 "in <filename>%1</filename>."
 msgstr ""
-"Neizdevās pārrakstīt datni, pārbaudiet vai jums ir nepieciešamās rakstīšanas "
-"tiesības datnei <filename>%1</filename>."
+"Neizdevās pārrakstīt datni. Pārbaudiet, vai jums ir nepieciešamās "
+"rakstīšanas tiesības mapē <filename>%1</filename>."
 
 #: lib/documentview/documentview.cpp:241
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Trash"
-msgstr "Atkritne"
+msgstr "Pārvietot uz atkritni"
 
 #: lib/documentview/documentview.cpp:242
 #, kde-format
 msgctxt "@action:button"
 msgid "Deselect"
-msgstr "Noņemt iezīmējumu"
+msgstr "Noņemt atlasi"
 
 #: lib/documentview/documentview.cpp:287 lib/imagemetainfomodel.cpp:440
 #: lib/thumbnailview/previewitemdelegate.cpp:416
@@ -2387,7 +2389,7 @@ msgstr "„Gwenview“ nevar attēlot šī tipa dokumentu"
 #: lib/documentview/documentview.cpp:693
 #, kde-kuit-format
 msgid "Loading <filename>%1</filename> failed"
-msgstr "Neizdevās ielādēt <filename>%1</filename>."
+msgstr "Neizdevās ielādēt <filename>%1</filename>"
 
 #: lib/documentview/documentviewcontroller.cpp:62
 #, kde-format
@@ -2426,22 +2428,21 @@ msgid ""
 "are displayed at a previous zoom value instead <link url='%2'>in the "
 "settings</link>.</para>"
 msgstr ""
-"<para>Šī iespēja attēlu ietilpina skata zonā:<list><item>„Gwenview“ attēlus, "
-"kas ir lielāki par skata zonu atveidos mazākā izmērā, lai tie ietilptu "
-"ekrānā.</item><item>Attēlus, kas ir mazāki par skata zonu, programma parādīs "
-"normālā izmērā. Ja vēlaties, lai mazākus attēlus programma palielinātu līdz "
-"skata zonai, <link url='%2'>iestatījumos</link> ieslēdziet iespēju "
-"<emphasis>Palielināt mazākus attēlus</emphasis>. </item></list></"
-"para><para>Ja iespēja „%1“ ir jau ieslēgta, nospiediet vēlreiz, lai to "
-"izslēgtu, un programma attēlu parādīs tā normālajā izmērā.</para><para>„%1“ "
-"ir noklusējuma tālummaiņas iestatījums attēliem. To iespējams mainīt <link "
-"url='%2'>iestatījumos</link>, lai attēlus parādītu iepriekš noteiktā "
-"tuvinājumā vai tālinājumā .</para>"
+"<para>Ietilpina attēlu pieejamajā skata zonā:<list><item>Attēli, kas ir "
+"lielāki par skata zonu, tiek parādīti mazākā izmērā, lai tie ietilptu.</"
+"item><item>Attēli, kas ir mazāki par skata zonu, tiek parādīti parastajā "
+"izmērā. Ja mazākiem attēliem jāaizņem visa pieejamā skata zona, <link "
+"url='%2'>iestatījumos</link> ieslēdziet <emphasis>Palielināt mazākus "
+"attēlus</emphasis>.</item></list></para><para>Ja „%1“ jau ir ieslēgts, "
+"nospiežot vēlreiz, tas tiks izslēgts, un attēls tiks parādīts parastajā "
+"izmērā.</para><para>„%1“ ir attēlu noklusējuma tālummaiņas režīms. <link "
+"url='%2'>Iestatījumos</link> to var mainīt tā, lai attēli tiktu parādīti ar "
+"iepriekšējo tālummaiņas vērtību.</para>"
 
 #: lib/documentview/documentviewcontroller.cpp:84
 #, kde-format
 msgid "Zoom to fill window by fitting to width or height"
-msgstr "Pietuviniet, lai piepildītu logu, samērojot platumu vai augstumu."
+msgstr "Tālummainīt, lai aizpildītu logu, ietilpinot pēc platuma vai augstuma"
 
 #: lib/documentview/documentviewcontroller.cpp:86
 #, kde-format
@@ -2449,7 +2450,7 @@ msgctxt ""
 "@action:button Zoom to fill (fit width or height), shown in status bar, keep "
 "it short please"
 msgid "Fill"
-msgstr "Ietilpināt"
+msgstr "Aizpildīt"
 
 #: lib/documentview/documentviewcontroller.cpp:91
 #, kde-format
@@ -2460,7 +2461,7 @@ msgstr "100%"
 #: lib/documentview/documentviewcontroller.cpp:99
 #, kde-format
 msgid "Show Bird's Eye View When Zoomed In"
-msgstr "Pietuvinot attēlu, parādīt kopskata lauciņu"
+msgstr "Pietuvinot rādīt putna lidojuma skatu"
 
 #: lib/documentview/documentviewcontroller.cpp:106
 #, kde-format
@@ -2492,18 +2493,16 @@ msgid "No document selected"
 msgstr "Nav izvēlēts neviens dokuments"
 
 #: lib/documentview/videoviewadapter.cpp:415
-#, fuzzy, kde-format
-#| msgid "Loop"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Loop: On"
-msgstr "Beigās sākt no jauna"
+msgstr "Atkārtot: ieslēgts"
 
 #: lib/documentview/videoviewadapter.cpp:415
-#, fuzzy, kde-format
-#| msgid "Loop"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Loop: Off"
-msgstr "Beigās sākt no jauna"
+msgstr "Atkārtot: izslēgts"
 
 #: lib/fullscreenbar.cpp:269 lib/statusbartoolbutton.cpp:144
 #, kde-format
@@ -2518,8 +2517,8 @@ msgid ""
 "The percentage of memory used by Gwenview before it\n"
 "            warns the user and suggest saving changes."
 msgstr ""
-"Atmiņas daļa procentos, ko „Gwenview“ izmantos pirms\n"
-"            lietotāja brīdināšana un ieteikšanas saglabāt izmaiņas."
+"Atmiņas daļa procentos, ko „Gwenview“ izmanto, pirms\n"
+"            brīdina lietotāju un iesaka saglabāt izmaiņas."
 
 #. i18n: ectx: whatsthis, entry (BlackListedExtensions), group (General)
 #: lib/gwenviewconfig.kcfg:70
@@ -2529,8 +2528,8 @@ msgid ""
 "            load. We exclude *.new as well because this is the extension\n"
 "            used for temporary files by KSaveFile."
 msgstr ""
-"Datņu paplašinājumu saraksts, ko „Gwenview“ nav jāmēģina\n"
-"            ielādēt. Ignorējams ir arī *.new, jo šo paplašinājumu\n"
+"Datņu paplašinājumu saraksts, ko „Gwenview“ nemēģina\n"
+"            ielādēt. Izslēgts ir arī *.new, jo šo paplašinājumu\n"
 "            „KSaveFile“ izmanto pagaidu datnēm."
 
 #. i18n: ectx: whatsthis, entry (ZoomMode), group (ImageView)
@@ -2549,28 +2548,23 @@ msgid ""
 "            own zoom and position (if these are changed, image A will NOT\n"
 "            be displayed with the updated zoom and position)."
 msgstr ""
-"Definē, kas notiek, ejot uz „B“ attēlu pēc kādas vietas pietuvināšanas „A“ "
-"attēlā.\n"
-"            Ja ir ieslēgts iestatījums „Automātiski ietilpināt“, „B“ attēla "
-"skats tiek\n"
-"            samazināts, lai attēls ietilptu ekrānā. Ja ir ieslēgts "
-"iestatījums „Paturēt\n"
-"            to pašu“, tad visiem attēliem būs viens un tas pats tuvinājums "
-"un\n"
-"            pozīcija: proti, „B“ attēls tiks atvērts ar tādiem pašiem "
-"tuvinājuma\n"
-"            parametriem, kādi bija „A“ attēlam (ja šie iestatījumi mainās, "
-"„A“ attēls\n"
-"            tiek parādīts ar atjauninātu tuvinājumu un pozīciju). Iestatot "
-"to uz „Individuāls“,\n"
-"            katrs attēls „atceras“ savu tuvinājumu un pozīciju: „B“ attēls "
-"sākotnēji tiek\n"
-"            parādīts ar tiem pašiem tuvinājuma parametriem, kas bija „A“ "
-"attēlam, tomēr tas\n"
-"            „atcerēsies“ savu tuvinājumu un pozīciju (ja tā „B“ attēla "
-"tuvinājums mainās,\n"
-"            „A“ attēls, NETIKS parādīts ar atjauninātu tuvinājumu un "
-"pozīciju)."
+"Nosaka, kas notiek, pārejot uz attēlu B pēc kādas attēla A\n"
+"            daļas pietuvināšanas. Ja iestatīts „Autofit“, attēls B tiek\n"
+"            tālināts, lai ietilptu ekrānā. Ja iestatīts „KeepSame“,\n"
+"            visiem attēliem ir kopīga tālummaiņa un novietojums: attēlam B\n"
+"            tiek iestatīti tie paši tālummaiņas parametri, kas attēlam A "
+"(un,\n"
+"            ja tie tiek mainīti, arī attēls A pēc tam tiek parādīts ar "
+"jauno\n"
+"            tālummaiņu un novietojumu). Ja iestatīts „Individual“, katrs "
+"attēls\n"
+"            atceras savu tālummaiņu un novietojumu: attēlam B sākotnēji "
+"tiek\n"
+"            iestatīti tie paši tālummaiņas parametri, kas attēlam A, bet pēc "
+"tam\n"
+"            tas atceras savu tālummaiņu un novietojumu (ja tie tiek "
+"mainīti,\n"
+"            attēls A NETIEK parādīts ar jauno tālummaiņu un novietojumu)."
 
 #. i18n: ectx: whatsthis, entry (RenderingIntent), group (ImageView)
 #: lib/gwenviewconfig.kcfg:228
@@ -2596,7 +2590,7 @@ msgstr ""
 #: lib/gwenviewconfig.kcfg:340
 #, kde-format
 msgid "Display slide show images in random order"
-msgstr "Rādīt attēlu slīdrādi nejaušā secībā."
+msgstr "Rādīt slīdrādes attēlus nejaušā secībā"
 
 #. i18n: ectx: label, entry (fullscreen), group (slide show)
 #: lib/gwenviewconfig.kcfg:344
@@ -2608,7 +2602,7 @@ msgstr "Rādīt slīdrādi pilnekrāna režīmā"
 #: lib/gwenviewconfig.kcfg:348
 #, kde-format
 msgid "Loop on images"
-msgstr "Pēc pēdējā attēla sākt no sākuma"
+msgstr "Atkārtot attēlus"
 
 #. i18n: ectx: label, entry (stopAtEnd), group (slide show)
 #: lib/gwenviewconfig.kcfg:352
@@ -2620,45 +2614,46 @@ msgstr "Apturēt pēc pēdējā attēla mapē"
 #: lib/gwenviewconfig.kcfg:356
 #, kde-format
 msgid "Interval between images (in seconds)"
-msgstr "Attēlu nomaiņas ātrums (sekundēs)"
+msgstr "Intervāls starp attēliem (sekundēs)"
 
 #. i18n: ectx: label, entry (CropPreserveAspectRatio), group (Crop)
 #: lib/gwenviewconfig.kcfg:372
 #, kde-format
 msgid "Restrict crop to image ratio when Advanced Settings disabled"
 msgstr ""
-"Ierobežot apgriešanu līdz attēla malu attiecībai, kad ir izslēgti papildu "
-"iestatījumi"
+"Ierobežot apgriešanu līdz attēla malu attiecībai, kad papildu iestatījumi ir "
+"izslēgti"
 
 #. i18n: ectx: label, entry (CropRatioIndex), group (Crop)
 #: lib/gwenviewconfig.kcfg:376
 #, kde-format
 msgid "Index representing selected ratio in the Advanced settings combobox"
 msgstr ""
-"Indekss, kas parāda atlasīto malu attiecību papildu iestatījumu lodziņā"
+"Indekss, kas norāda atlasīto malu attiecību papildu iestatījumu kombinētajā "
+"lodziņā"
 
 #. i18n: ectx: label, entry (CropRatioWidth), group (Crop)
 #: lib/gwenviewconfig.kcfg:380
 #, kde-format
 msgid "Last used crop ratio width when Advanced Settings enabled"
 msgstr ""
-"Pēdējā izmantotā apgriešana līdz malu attiecībai, kad ir ieslēgti papildu "
-"iestatījumi"
+"Pēdējās izmantotās apgriešanas malu attiecības platums, kad papildu "
+"iestatījumi ir ieslēgti"
 
 #. i18n: ectx: label, entry (CropRatioHeight), group (Crop)
 #: lib/gwenviewconfig.kcfg:384
 #, kde-format
 msgid "Last used crop ratio height when Advanced Settings enabled"
 msgstr ""
-"Pēdējās izmantotās apgriešanas malu attiecības augstums, kas ir ieslēgti "
-"papildu iestatījumi"
+"Pēdējās izmantotās apgriešanas malu attiecības augstums, kad papildu "
+"iestatījumi ir ieslēgti"
 
 #. i18n: ectx: label, entry (CropShowGridlinesEnabled), group (Crop)
 #: lib/gwenviewconfig.kcfg:388
 #, kde-format
 msgid "Last used gridlines visibility when Advanced Settings enabled"
 msgstr ""
-"Pēdējo izmantoto režģa līniju redzamība, kad ir ieslēgti papildu iestatījumi"
+"Pēdējā izmantotā režģa līniju redzamība, kad papildu iestatījumi ir ieslēgti"
 
 #: lib/historymodel.cpp:153
 #, kde-format
@@ -2687,7 +2682,7 @@ msgstr "Datnes izmērs"
 #, kde-format
 msgctxt "@item:intable"
 msgid "Date Created"
-msgstr "Izveidošanas datums"
+msgstr "Izveides datums"
 
 #: lib/imagemetainfomodel.cpp:257
 #, kde-format
@@ -2699,7 +2694,7 @@ msgstr "Izmaiņu datums"
 #, kde-format
 msgctxt "@item:intable"
 msgid "Date Accessed"
-msgstr "Piekļūšanas datums"
+msgstr "Piekļuves datums"
 
 #: lib/imagemetainfomodel.cpp:259
 #, kde-format
@@ -2729,7 +2724,7 @@ msgstr "Datnes tips"
 #, kde-format
 msgctxt "@title:group General info about the image"
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: lib/imagemetainfomodel.cpp:446
 #, kde-format
@@ -2845,8 +2840,8 @@ msgstr "Izmērs:"
 msgid ""
 "Click on a red eye and choose a size, or double-click to correct instantly."
 msgstr ""
-"Klikšķiniet uz sarkanās acs un izvēlaties izmēru vai veiciet dubultklikšķi, "
-"lai to koriģētu uzreiz."
+"Noklikšķiniet uz sarkanās acs un izvēlieties izmēru vai veiciet "
+"dubultklikšķi, lai to uzreiz koriģētu."
 
 #: lib/resize/resizeimagedialog.cpp:76
 #, kde-format
@@ -2856,8 +2851,8 @@ msgid ""
 "for lossy images using the value set in 'Lossy image save quality'."
 msgstr ""
 "Pieņemot, ka attēla formāts netiks mainīts un\n"
-"zudumradošiem attēliem tiks izmantota vērtība, kas ir noteikta „Zudumradošu "
-"attēlu saglabāšanas kvalitāte“."
+"zudumradošiem attēliem tiks izmantota vērtība, kas iestatīta opcijā "
+"„Zudumradoša attēla saglabāšanas kvalitāte“."
 
 #: lib/resize/resizeimagedialog.cpp:219
 #, kde-format
@@ -2924,7 +2919,7 @@ msgstr "Pašreizējais izmērs:"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Assign this tag to all selected images"
-msgstr "Piešķirt šo birku visiem izvēlētajiem attēliem"
+msgstr "Piešķirt šo birku visiem atlasītajiem attēliem"
 
 #: lib/semanticinfo/tagwidget.cpp:146
 #, kde-format
@@ -2935,7 +2930,7 @@ msgstr "Pievienot birku"
 #, kde-format
 msgctxt "@item:inmenu toggle loop in slideshow"
 msgid "Loop"
-msgstr "Beigās sākt no sākuma"
+msgstr "Atkārtot"
 
 #: lib/slideshow.cpp:168
 #, kde-format
@@ -2989,13 +2984,13 @@ msgstr "Pagriezt pa kreisi"
 #, kde-format
 msgctxt "(qtundo-format)"
 msgid "Mirror"
-msgstr "Parādīt spoguļskatā"
+msgstr "Spoguļot"
 
 #: lib/transformimageoperation.cpp:67
 #, kde-format
 msgctxt "(qtundo-format)"
 msgid "Flip"
-msgstr "Apmest"
+msgstr "Apgriezt otrādi"
 
 #: lib/transformimageoperation.cpp:72
 #, kde-format
