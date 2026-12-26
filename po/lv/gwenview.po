@@ -14,7 +14,7 @@ msgstr ""
 "Project-Id-Version: gwenview\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-22 00:59+0000\n"
-"PO-Revision-Date: 2026-12-20 12:40+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -23,7 +23,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -1707,17 +1707,16 @@ msgid "Play Motion Photo"
 msgstr "Atskaņot kustīgo fotoattēlu"
 
 #: app/viewmainpage.cpp:201
-#, fuzzy, kde-format
-#| msgid "Open With"
+#, kde-format
 msgctxt "@action:button"
 msgid "Open With…"
-msgstr "Atvērt ar"
+msgstr "Atvērt ar…"
 
 #: app/viewmainpage.cpp:394
 #, kde-format
 msgctxt "@info"
 msgid "This file contains multiple images. Only the first image is displayed."
-msgstr ""
+msgstr "Šajā datnē ir vairāki attēli. Tiek parādīts tikai pirmais attēls."
 
 #: app/viewmainpage.cpp:407
 #, kde-format
@@ -3025,7 +3024,6 @@ msgstr "&Skats"
 #~ msgstr "%"
 
 #, fuzzy
-#~| msgid "Background color:"
 #~ msgctxt "@label:chooser Describes what a row of buttons control"
 #~ msgid "Background color:"
 #~ msgstr "Fona krāsa:"
@@ -3061,7 +3059,6 @@ msgstr "&Skats"
 #~ msgstr "Spraudņi netika atrasti"
 
 #, fuzzy
-#~| msgid "Other Plugins"
 #~ msgctxt "@item:inmenu"
 #~ msgid "Install Plugins"
 #~ msgstr "Citi spraudņi"
@@ -3111,7 +3108,6 @@ msgstr "&Skats"
 #~ msgstr "Semantiskā informācija"
 
 #, fuzzy
-#~| msgid "Forget this Folder"
 #~ msgctxt "@action Open Recent menu"
 #~ msgid "Forget All Files && Folders"
 #~ msgstr "Aizmirst šo mapi"
@@ -3169,12 +3165,10 @@ msgstr "&Skats"
 #~ msgstr "Pievienot vietām"
 
 #, fuzzy
-#~| msgid "Zoom to Fit"
 #~ msgid "Zoom to Fit Width"
 #~ msgstr "Mērogot, lai ietilptu"
 
 #, fuzzy
-#~| msgid "Width"
 #~ msgctxt ""
 #~ "@action:button Zoom to fit width, shown in status bar, keep it short "
 #~ "please"
@@ -3250,17 +3244,14 @@ msgstr "&Skats"
 #~ msgstr "Autortiesības 2000-2010 Aurélien Gâteau"
 
 #, fuzzy
-#~| msgid "Thumbnails"
 #~ msgid "thumbnailgen"
 #~ msgstr "Sīktēli"
 
 #, fuzzy
-#~| msgid "Image Position"
 #~ msgid "Image dir to open"
 #~ msgstr "Attēla pozīcija"
 
 #, fuzzy
-#~| msgid "Trash"
 #~ msgctxt "@action:button"
 #~ msgid "Trash"
 #~ msgstr "Miskaste"
@@ -3297,7 +3288,6 @@ msgstr "&Skats"
 #~ msgstr "Pielietot"
 
 #, fuzzy
-#~| msgid "Create Folder"
 #~ msgctxt "@title:window"
 #~ msgid "Create Folder"
 #~ msgstr "Izveidot mapi"
@@ -3350,18 +3340,14 @@ msgstr "&Skats"
 #~ msgstr "Ierobežot proporciju"
 
 #, fuzzy
-#~| msgid "Delete"
 #~ msgid "Delete Files"
 #~ msgstr "Dzēst"
 
 #, fuzzy
-#~| msgid "Move To"
 #~ msgid "Move to Trash"
 #~ msgstr "Pārvietot uz"
 
 #, fuzzy
-#~| msgctxt "Verb"
-#~| msgid "Trash"
 #~ msgctxt "Verb"
 #~ msgid "&Trash"
 #~ msgstr "Izmest"
