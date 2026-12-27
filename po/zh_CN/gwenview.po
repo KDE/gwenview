@@ -1665,17 +1665,16 @@ msgid "Play Motion Photo"
 msgstr "播放动态照片"
 
 #: app/viewmainpage.cpp:201
-#, fuzzy, kde-format
-#| msgid "Open With"
+#, kde-format
 msgctxt "@action:button"
 msgid "Open With…"
-msgstr "打开方式"
+msgstr "打开方式…"
 
 #: app/viewmainpage.cpp:394
 #, kde-format
 msgctxt "@info"
 msgid "This file contains multiple images. Only the first image is displayed."
-msgstr ""
+msgstr "此文件包含多张图像。仅显示第一张图像。"
 
 #: app/viewmainpage.cpp:407
 #, kde-format
