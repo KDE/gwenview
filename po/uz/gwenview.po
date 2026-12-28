@@ -417,7 +417,7 @@ msgstr "Nomini özgartiriş..."
 #, kde-format
 msgctxt "Verb"
 msgid "Trash"
-msgstr "Çiqindi qutisi"
+msgstr "Çiqindilar qutisiga köçiriş"
 
 #: app/fileopscontextmanageritem.cpp:168
 #, kde-format
@@ -576,7 +576,7 @@ msgstr "Slayd-şou"
 #: app/fullscreenconfigwidget.ui:29
 #, kde-format
 msgid "Interval:"
-msgstr "Interval:"
+msgstr "Oraliq:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, mSlideShowLoopCheckBox)
 #: app/fullscreenconfigwidget.ui:75
@@ -618,7 +618,7 @@ msgstr "Eskizlarni körsatiş"
 #: app/fullscreenconfigwidget.ui:130
 #, kde-format
 msgid "Height:"
-msgstr "Uzunasi:"
+msgstr "Balandligi:"
 
 #: app/fullscreencontent.cpp:238
 #, kde-format
@@ -721,7 +721,7 @@ msgstr "Töq kulrang tekstura"
 #: app/generalconfigpage.ui:135
 #, kde-format
 msgid "Black"
-msgstr "Qora (Black)"
+msgstr "Qora"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: app/generalconfigpage.ui:158
@@ -1689,17 +1689,16 @@ msgid "Play Motion Photo"
 msgstr "Harakatli suratni ijro etiş"
 
 #: app/viewmainpage.cpp:201
-#, fuzzy, kde-format
-#| msgid "Open With"
+#, kde-format
 msgctxt "@action:button"
 msgid "Open With…"
-msgstr "Bilan oçiş"
+msgstr "Bilan oçiş…"
 
 #: app/viewmainpage.cpp:394
 #, kde-format
 msgctxt "@info"
 msgid "This file contains multiple images. Only the first image is displayed."
-msgstr ""
+msgstr "Uşbu faylda bir neçta rasm mavjud. Faqat birinçi rasm körsatilmoqda."
 
 #: app/viewmainpage.cpp:407
 #, kde-format
@@ -1829,9 +1828,9 @@ msgid "One document has been skipped because it had already been imported."
 msgid_plural ""
 "%1 documents have been skipped because they had already been imported."
 msgstr[0] ""
-"Bitta hujjat allaqaçon import qilinganligi sababli ötkaşib yuborildi."
+"Bitta hujjat allaqaçon import qilinganligi sababli ötkazib yuborildi."
 msgstr[1] ""
-"%1 ta hujjat allaqaçon import qilinganligi sababli ötkaşib yuborildi."
+"%1 ta hujjat allaqaçon import qilinganligi sababli ötkazib yuborildi."
 
 #: importer/importdialog.cpp:103
 #, kde-format
@@ -1859,8 +1858,8 @@ msgstr[1] "Import qilingan %1 ta hujjat qurilmadan öçirilsinmi?"
 #, kde-format
 msgid "Delete the skipped document from the device?"
 msgid_plural "Delete the %1 skipped documents from the device?"
-msgstr[0] "Ötkaşib yuborilgan hujjat qurilmadan öçirilsinmi?"
-msgstr[1] "Ötkaşib yuborilgan %1 ta hujjat qurilmadan öçirilsinmi?"
+msgstr[0] "Ötkazib yuborilgan hujjat qurilmadan öçirilsinmi?"
+msgstr[1] "Ötkazib yuborilgan %1 ta hujjat qurilmadan öçirilsinmi?"
 
 #: importer/importdialog.cpp:116
 #, kde-format
@@ -1868,9 +1867,9 @@ msgctxt "Singular sentence is actually never used."
 msgid "Delete the imported or skipped document from the device?"
 msgid_plural "Delete the %1 imported and skipped documents from the device?"
 msgstr[0] ""
-"Import qilingan yoki ötkaşib yuborilgan hujjat qurilmadan öçirilsinmi?"
+"Import qilingan yoki ötkazib yuborilgan hujjat qurilmadan öçirilsinmi?"
 msgstr[1] ""
-"Import qilingan va ötkaşib yuborilgan %1 ta hujjat qurilmadan öçirilsinmi?"
+"Import qilingan yoki ötkazib yuborilgan %1 ta hujjat qurilmadan öçirilsinmi?"
 
 #: importer/importdialog.cpp:123
 #, kde-format
@@ -2420,14 +2419,14 @@ msgstr ""
 "kattalaştiriş</emphasis> parametrini yoqing.</item></list></para><para>Agar "
 "\"%1\" allaqaçon yoqilgan bölsa, uni qayta bosiş uni öçiradi va tasvir "
 "odatiy ölçamida körsatiladi.</para><para>\"%1\" tasvirlar uçun standart "
-"massştablaş rejimidir. Tasvirlar oldingi massştab qiymatida körsatilişi uçun "
+"masştablaş rejimidir. Tasvirlar oldingi masştab qiymatida körsatilişi uçun "
 "buni <link url='%2'>sozlamalarda</link> özgartiriş mumkin.</para>"
 
 #: lib/documentview/documentviewcontroller.cpp:84
 #, kde-format
 msgid "Zoom to fill window by fitting to width or height"
 msgstr ""
-"Kenglik yoki balandlikka moslaştiriş orqali oynani töldiriş uçun massştablaş"
+"Kenglik yoki balandlikka moslaştiriş orqali oynani töldiriş uçun masştablaş"
 
 #: lib/documentview/documentviewcontroller.cpp:86
 #, kde-format
@@ -2544,7 +2543,13 @@ msgstr ""
 "özgartirilsa,\n"
 "            A rasmi ham yangilangan masştab va joylaşuv bilan körsatiladi). "
 "Agar Individual ga\n"
-"            örnatilsa, barça rasmlar öz masştab va joylaşuvini eslab qoladi."
+"            örnatilsa, barça rasmlar öz masştab va joylaşuvini eslab qoladi: "
+"B rasmi dastlab\n"
+"            A rasmi bilan bir xil masştab parametrlariga örnatiladi, lekin "
+"keyin öz masştab va\n"
+"            joylaşuvini eslab qoladi (agar ular özgartirilsa, A rasmi "
+"yangilangan masştab va\n"
+"            joylaşuv bilan körsatilMAYDI)."
 
 #. i18n: ectx: whatsthis, entry (RenderingIntent), group (ImageView)
 #: lib/gwenviewconfig.kcfg:228
@@ -2565,7 +2570,7 @@ msgstr ""
 "imkoniyatlariga\n"
 "            moslaş uçun masştablaydi. \"Nisbiy\" faqat körsatib bölmaydigan "
 "ranglarni\n"
-"            siqadi va boşqa ranglarni öziğa tegmaydi."
+"            siqadi va boşqa ranglarga tegmaydi."
 
 #. i18n: ectx: label, entry (random), group (slide show)
 #: lib/gwenviewconfig.kcfg:340
@@ -2601,7 +2606,7 @@ msgstr "Tasvirlar orasidagi interval (soniyalarda)"
 #: lib/gwenviewconfig.kcfg:372
 #, kde-format
 msgid "Restrict crop to image ratio when Advanced Settings disabled"
-msgstr "Qöşimça sozlamalar öçirilganda qirqişni tasvir nisbati bilan çelovlaş"
+msgstr "Qöşimça sozlamalar öçirilganda qirqişni tasvir nisbati bilan çeklaş"
 
 #. i18n: ectx: label, entry (CropRatioIndex), group (Crop)
 #: lib/gwenviewconfig.kcfg:376
@@ -2675,7 +2680,7 @@ msgstr "Kirilgan sana"
 #, kde-format
 msgctxt "@item:intable"
 msgid "Path"
-msgstr "Qöyiş"
+msgstr "Yöl"
 
 #: lib/imagemetainfomodel.cpp:260
 #, kde-format
@@ -2752,13 +2757,13 @@ msgstr "Tasvir joylaşuvi"
 #: lib/print/printoptionspage.ui:45
 #, kde-format
 msgid "Scaling"
-msgstr "Massştablaş"
+msgstr "Masştablaş"
 
 #. i18n: ectx: property (text), widget (QRadioButton, mNoScale)
 #: lib/print/printoptionspage.ui:51
 #, kde-format
 msgid "&No scaling"
-msgstr "&Massştablanmasin"
+msgstr "&Masştablanmasin"
 
 #. i18n: ectx: property (text), widget (QRadioButton, mScaleToPage)
 #: lib/print/printoptionspage.ui:61
@@ -2770,7 +2775,7 @@ msgstr "Tasvirni sahifaga &moslaştiriş"
 #: lib/print/printoptionspage.ui:123
 #, kde-format
 msgid "&Scale to:"
-msgstr "&Massştablaş:"
+msgstr "&Masştablaş:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel2)
 #: lib/print/printoptionspage.ui:158
