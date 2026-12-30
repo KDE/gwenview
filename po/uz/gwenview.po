@@ -1557,7 +1557,7 @@ msgstr "Nol"
 #: app/semanticinfodialog.ui:13
 #, kde-format
 msgid "Tag Editor"
-msgstr "Teg tahrirlağici"
+msgstr "Teglar muharriri"
 
 #. i18n: ectx: property (text), widget (QPushButton, mPreviousButton)
 #: app/semanticinfodialog.ui:31
