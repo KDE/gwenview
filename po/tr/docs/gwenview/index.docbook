@@ -1198,7 +1198,7 @@
                     <para
 >JPEG, WEBP, AVIF, HEIF ve HEIC gibi kayıplı görsel biçimleri için kaydetme/sıkıştırma kalitesi ayarı; bir dosyayı kayıplı görsel biçiminde kaydederken <guilabel
 >Farklı Kaydet</guilabel
-> iletişim kutusunda geçici olarak geçersiz kılınabilir. Var olan bir kayıplı görseli yeni bir adla kaydederken veya kayıpsız bir düzenleme (örneğin, yalnızca EXIF döndürme etiketini değiştiren döndürme) gerçekleştirdikten sonra, gerçek görsel üzerinde herhangi bir değişiklik yapılmadığından dosyanın görünümü değişmez.</para>
+> iletişim kutusunda geçici olarak geçersiz kılınabilir. Var olan bir kayıplı görseli yeni bir adla kaydederken veya kayıpsız bir düzenleme (örneğin, yalnızca EXIF döndürme etiketini değiştiren döndürme) gerçekleştirdikten sonra, gerçek görsel üzerinde herhangi bir değişiklik yapılmadığından dosyanın görünüşü değişmez.</para>
                 </listitem>
             </varlistentry>
             <varlistentry>
